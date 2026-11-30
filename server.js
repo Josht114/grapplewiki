@@ -6,6 +6,7 @@
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 const { KINDS, HEADER_FIELDS, ID_RE, LOCAL_IMAGE_RE, parsePage, serializePage } = require("./pagefile");
 
 const ROOT = __dirname;
@@ -57,6 +58,10 @@ function readWikiJson() {
 }
 function writeWikiJson(data) { writeFileAtomic(WIKI_FILE, JSON.stringify(data, null, 2) + "\n"); }
 
+// A page's version: a short hash of its file. The browser sends back the version it loaded when it saves, so a
+// save made from an out-of-date copy (e.g. an editor opened before photos were added to the file) is refused.
+const versionOf = text => crypto.createHash("sha1").update(text).digest("hex").slice(0, 12);
+
 function readAllPages() {
   const out = { positions: [], techniques: [], concepts: [] };
   for (const [kind, dir] of Object.entries(KINDS)) {
@@ -66,7 +71,8 @@ function readAllPages() {
       const id = f.slice(0, -3);
       if (!ID_RE.test(id)) return;
       try {
-        out[dir].push(Object.assign(parsePage(fs.readFileSync(path.join(kindDir(kind), f), "utf8")), { id }));
+        const text = fs.readFileSync(path.join(kindDir(kind), f), "utf8");
+        out[dir].push(Object.assign(parsePage(text), { id, version: versionOf(text) }));
       } catch (e) {
         console.warn(`Skipping ${dir}/${f}: ${e.message}`);
       }
@@ -239,9 +245,10 @@ async function api(req, res, parts) {
     let id = slugify(page.name), n = 2;
     while (findPage(id)) id = `${slugify(page.name)}-${n++}`;
     if (kind !== "position" && page.order === undefined) page.order = nextOrder(kind);
-    writeFileAtomic(pageFile(kind, id), serializePage(kind, page));
+    const text = serializePage(kind, page);
+    writeFileAtomic(pageFile(kind, id), text);
     console.log(`created ${KINDS[kind]}/${id}.md`);
-    return send(res, 201, Object.assign(page, { id }));
+    return send(res, 201, Object.assign(page, { id, version: versionOf(text) }));
   }
 
   const id = parts[2];
@@ -250,13 +257,25 @@ async function api(req, res, parts) {
   if (!fs.existsSync(file)) throw new HttpError(404, "No such page.");
 
   // PUT /api/pages/:kind/:id  -> save
+  // Send "baseVersion" (the version the browser loaded) to have the save refused with 409 if the file has changed
+  // since; the reply then carries the file's current copy as "current" so the browser can let the user choose.
   if (req.method === "PUT") {
-    const existing = parsePage(fs.readFileSync(file, "utf8"));
-    const page = clean(kind, await readBody(req));
+    const before = fs.readFileSync(file, "utf8");
+    const existing = parsePage(before);
+    const body = await readBody(req);
+    if (body.baseVersion !== undefined && body.baseVersion !== versionOf(before)) {
+      return send(res, 409, {
+        error: "This page has changed in its file since you loaded it.",
+        conflict: true,
+        current: Object.assign(existing, { id, version: versionOf(before) })
+      });
+    }
+    const page = clean(kind, body);
     if (kind !== "position" && page.order === undefined && existing.order !== undefined) page.order = existing.order;
-    writeFileAtomic(file, serializePage(kind, page));
+    const text = serializePage(kind, page);
+    writeFileAtomic(file, text);
     console.log(`saved ${KINDS[kind]}/${id}.md`);
-    return send(res, 200, Object.assign(page, { id }));
+    return send(res, 200, Object.assign(page, { id, version: versionOf(text) }));
   }
 
   // DELETE /api/pages/:kind/:id

@@ -45,18 +45,3 @@ Keep your hips back and don't let them pull you in.
 1. Keep your posture.
 2. Hips back.
 3. Control their knees and pass.
-
-## Images
-
-![1. Pull them in with your grips](needed)
-![2. Wrap both legs around their waist](needed)
-![3. Lock your ankles](needed)
-![4. Break their posture](needed)
-
-## Video
-
-https://www.youtube.com/watch?v=5Sd98SryeG4
-
-## Notes
-
-Video: "BJJ Half Guard 101, How To Recover Closed Guard" (Training Jiu Jitsu).

@@ -33,7 +33,7 @@
       body: body ? JSON.stringify(body) : undefined
     });
     const data = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(data.error || `Server returned ${res.status}`);
+    if (!res.ok) throw Object.assign(new Error(data.error || `Server returned ${res.status}`), { status: res.status, data });
     return data;
   }
   async function loadWiki() {
@@ -354,9 +354,17 @@
       box.querySelectorAll(".st-btn").forEach(b => (b.disabled = true));
       msg.textContent = "Saving…";
       try {
-        const rec = Object.assign({}, t, { status });
-        delete rec.kind; delete rec.id;
-        const saved = await apiCall("PUT", `/api/pages/technique/${t.id}`, rec);
+        // send the version this copy came from; if the file has changed since (e.g. photos added), put the new
+        // status on the file's current copy instead, so nothing else in the file is undone
+        const put = page => {
+          const rec = Object.assign({}, page, { status, baseVersion: page.version });
+          delete rec.kind; delete rec.id; delete rec.version;
+          return apiCall("PUT", `/api/pages/technique/${t.id}`, rec);
+        };
+        let saved, stale = false;
+        try { saved = await put(t); }
+        catch (e) { if (e.status === 409 && e.data.current) { stale = true; saved = await put(e.data.current); } else throw e; }
+        if (stale) { storePage("technique", saved); route(); return; } // redraw the page with the file's newer content
         storePage("technique", saved);
         box.querySelectorAll(".st-btn").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.status === saved.status)));
         msg.textContent = "Saved";
@@ -1593,9 +1601,22 @@
         breakdown: f.get("breakdown").trim(), defense: f.get("defense").trim(), defenseSteps: f.get("defenseSteps").split("\n").map(s => s.trim()).filter(Boolean) });
       else if (kind === "position") Object.assign(rec, { side: f.get("side"), counterpart: f.get("counterpart") || null, principles: f.get("principles").trim() });
       if (!isNew && pages.get(form.dataset.id).order !== undefined) rec.order = pages.get(form.dataset.id).order;
+      if (!isNew) rec.baseVersion = base.version;
+      await saveRec(kind, isNew, rec, f);
+    });
 
-      const btn = form.querySelector("button[type=submit]");
+    // The page as it was when the editor opened. Saves send its version; if the file has changed since
+    // (e.g. photos were added to it), the server refuses and the user chooses what to do.
+    let base = form.dataset.new === "1" ? null : JSON.parse(JSON.stringify(pages.get(form.dataset.id)));
+    const conflictBox = document.createElement("div");
+    conflictBox.className = "conflict"; conflictBox.hidden = true; conflictBox.setAttribute("role", "alert");
+    errBox.before(conflictBox);
+    const btn = form.querySelector("button[type=submit]");
+    const resetBtn = () => { btn.disabled = false; btn.textContent = "Save"; };
+
+    async function saveRec(kind, isNew, rec, f) {
       btn.disabled = true; btn.textContent = "Saving…";
+      errBox.hidden = true; conflictBox.hidden = true;
       try {
         const saved = isNew
           ? await apiCall("POST", `/api/pages/${kind}`, rec)
@@ -1604,10 +1625,51 @@
         if (kind === "position") await savePlacements(saved.id, { layout: f.get("placement") || "", simpleLayout: f.get("simplePlacement") || "" });
         location.hash = href(pages.get(saved.id));
       } catch (e) {
+        if (e.status === 409 && e.data && e.data.current) return showConflict(kind, rec, e.data.current, f);
         showError("Couldn't save: " + e.message);
-        btn.disabled = false; btn.textContent = "Save";
+        resetBtn();
       }
-    });
+    }
+
+    function showConflict(kind, rec, cur, f) {
+      const norm = v => Array.isArray(v) ? v.map(s => String(s).trim()).filter(Boolean).join("\n") : (v == null ? "" : String(v).trim());
+      const fields = Object.keys(rec).filter(k => k !== "baseVersion" && k !== "order");
+      const mine = fields.filter(k => norm(rec[k]) !== norm(base[k]));
+      const theirs = fields.filter(k => norm(cur[k]) !== norm(base[k]));
+      const clash = mine.filter(k => theirs.includes(k) && norm(rec[k]) !== norm(cur[k]));
+      const retry = r => { base = cur; r.baseVersion = cur.version; r.order = cur.order ?? r.order; saveRec(kind, false, r, f); };
+      if (!theirs.length) return retry(rec); // the file changed, but not in anything the editor shows: just save
+      const LABEL = { name: "Name", summary: "Summary", steps: kind === "technique" ? "Key steps" : "Key points", breakdown: "Detailed breakdown",
+        defense: "Defense", defenseSteps: "Defense", images: "Images", video: "Video", notes: "Notes", from: "From", to: "To", col: "Column",
+        type: "Type", attire: "Attire", status: "Status", side: "Side", counterpart: "Counterpart", principles: "Principles" };
+      const names = ks => [...new Set(ks.map(k => LABEL[k] || k))].join(", ");
+      conflictBox.innerHTML = `
+        <p><strong>⚠ This page has changed in its file since you opened the editor.</strong>
+          Saving now would undo those changes.</p>
+        <ul>
+          <li>Changed in the file: <strong>${esc(names(theirs))}</strong></li>
+          <li>Changed by you: <strong>${esc(mine.length ? names(mine) : "nothing")}</strong></li>
+        </ul>
+        ${clash.length ? `<p>You both changed <strong>${esc(names(clash))}</strong>, so they can't be combined. Copy anything you want to keep from the boxes below before loading the newer version.</p>` : ""}
+        <div class="actions">
+          ${clash.length ? "" : `<button type="button" class="btn primary" data-act="combine">Combine: keep both changes</button>`}
+          <button type="button" class="btn" data-act="mine">Save mine anyway (undo the file's changes)</button>
+          <button type="button" class="btn" data-act="theirs">Load the newer version (lose my changes)</button>
+          <button type="button" class="btn" data-act="cancel">Keep editing</button>
+        </div>`;
+      conflictBox.hidden = false;
+      conflictBox.scrollIntoView({ block: "center" });
+      conflictBox.querySelectorAll("[data-act]").forEach(b => b.addEventListener("click", () => {
+        const act = b.dataset.act;
+        if (act === "combine") {
+          const merged = Object.assign({}, rec);
+          fields.forEach(k => { merged[k] = mine.includes(k) ? rec[k] : cur[k]; });
+          retry(merged);
+        } else if (act === "mine") retry(Object.assign({}, rec));
+        else if (act === "theirs") { storePage(kind, cur); route(); }
+        else { conflictBox.hidden = true; resetBtn(); }
+      }));
+    }
     const del = document.getElementById("deleteBtn");
     if (del) del.addEventListener("click", async () => {
       const p = pages.get(form.dataset.id);
