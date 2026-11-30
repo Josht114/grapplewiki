@@ -53,7 +53,7 @@ Crossface and underhook, and keep your weight heavy on their hips.
 
 ## Images
 
-![1. Frame one forearm on the neck, the other hand on the hip](needed)
+![1. Frame one forearm on the neck, the other hand on the hip (own image)](images/Bottom%20side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/Frame%20one%20forearm%20on%20the%20neck%20the%20other%20hand%20on%20the%20hip.png)
 ![2. Bridge into them to lift their weight](needed)
 ![3. Shrimp away to create space](needed)
 ![4. Slide your knee into the gap and recover guard](needed)
@@ -68,5 +68,7 @@ https://www.youtube.com/watch?v=1zY2DT7ufKM
 See [[Frames]].
 
 Videos: "BJJ - Shrimp from Side Control" (Focused Fight Team); "side control: escape to half guard" (FIT Jiu Jitsu Jordan/ Samy Aljamal), for the half guard outcome.
+
+Photo 1: own image, saved in images/Bottom side control/Side control escape (frame & shrimp)/.
 
 Merged with the old "Side control escape (knee in to half guard)" page.

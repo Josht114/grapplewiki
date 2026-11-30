@@ -56,6 +56,10 @@ const BODY_FIELDS = ["summary", "steps", "principles", "breakdown", "defense", "
 const numbered = l => /^\s*(?:\d+[.)]|[-*])\s+/.test(l);
 const stripNumber = l => l.replace(/^\s*(?:\d+[.)]|[-*])\s+/, "").trim();
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+// A photo in the images folder, as written on a page: "images/<folder>/.../<file>.jpg". Letters, digits, - _ . and
+// %20 %26 %27 %28 %29 %2C (space & ' ( ) ,); no "..", no slashes inside a name, no other file types.
+// app.js has a copy of this rule; keep the two the same.
+const LOCAL_IMAGE_RE = /^images\/(?:[A-Za-z0-9_-](?:[A-Za-z0-9._-]|%2[06789C])*\/)*[A-Za-z0-9_-](?:[A-Za-z0-9._-]|%2[06789C])*\.(?:jpe?g|png|gif|webp|avif)$/i;
 
 function parseValue(v) {
   if (v === "" || v === "null" || v === "~") return null;
@@ -143,4 +147,4 @@ function serializePage(kind, page) {
   return out;
 }
 
-module.exports = { KINDS, HEADER_FIELDS, BODY_FIELDS, ID_RE, parsePage, serializePage };
+module.exports = { KINDS, HEADER_FIELDS, BODY_FIELDS, ID_RE, LOCAL_IMAGE_RE, parsePage, serializePage };

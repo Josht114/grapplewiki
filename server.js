@@ -6,14 +6,12 @@
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
-const { KINDS, HEADER_FIELDS, ID_RE, parsePage, serializePage } = require("./pagefile");
+const { KINDS, HEADER_FIELDS, ID_RE, LOCAL_IMAGE_RE, parsePage, serializePage } = require("./pagefile");
 
 const ROOT = __dirname;
 const PAGES_DIR = path.join(ROOT, "pages");
 const IMAGES_DIR = path.join(ROOT, "images"); // your own photos, shown on pages as images/<file>
 const IMAGE_TYPES = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".gif": "image/gif", ".webp": "image/webp", ".avif": "image/avif" };
-// "images/<folder>/<file>.jpg": letters, digits, - _ . and %20 for spaces; no "..", no other file types
-const LOCAL_IMAGE_RE = /^images\/(?:[A-Za-z0-9_-](?:[A-Za-z0-9._-]|%20)*\/)*[A-Za-z0-9_-](?:[A-Za-z0-9._-]|%20)*\.(?:jpe?g|png|gif|webp|avif)$/i;
 const WIKI_FILE = path.join(ROOT, "wiki.json");
 const CORE_GAME_FILE = path.join(ROOT, "core-game.json"); // the game built on the Core game page
 const STUDY_GUIDE_FILE = path.join(ROOT, "study-guide.json"); // the order of moves on the Study guide page

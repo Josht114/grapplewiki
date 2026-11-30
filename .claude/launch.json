@@ -6,6 +6,13 @@
       "runtimeExecutable": "node",
       "runtimeArgs": ["server.js"],
       "port": 8417
+    },
+    {
+      "name": "grapplewiki-test",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["server.js"],
+      "env": { "PORT": "8418" },
+      "port": 8418
     }
   ]
 }
