@@ -8,7 +8,7 @@ attire: both
 status: complete
 order: 920
 ---
-Protect the neck, slide your back to the mat on the side of the arm under your armpit, clear the bottom hook, and turn in to end on top.
+Protect the neck, slide your back to the mat on the side of the arm under your armpit, clear the bottom hook, and turn in to end on top in their half guard, or in your guard if you can't come up on top.
 
 ## Key steps
 
@@ -35,10 +35,13 @@ Protect the neck, slide your back to the mat on the side of the arm under your a
 ### 3. Clear the bottom hook (closest to the floor) with your hand or leg
 - Once you're on your side, the bottom hook is the one nearest the floor.
 - Push it off with your hand, or scrape it off with your other leg, so your hips can get to the mat.
+- Try to trap the cleared hook under your leg so they can't put it back in.
 
 ### 4. Turn in and end on top in their half guard
 - Turn in toward them, chest to chest.
-- They end on their back with one of your legs trapped: you're on top in their half guard.
+- **Two outcomes:**
+- **You come up on top:** they end on their back with one of your legs trapped: you're on top in their half guard.
+- **You can't come up on top** (they follow your hips or keep you down): turn in to face them and bring your legs in front of their hips to recover [[Bottom open guard]].
 
 ### Common mistakes
 - **Going to the wrong side:** slide to the side of the arm under your armpit, not the choking arm's side.
@@ -69,3 +72,5 @@ https://www.youtube.com/watch?v=N6lKNqUOZoY
 Video: "How to Escape the Back EVERY TIME" (Matt Arroyo Jiu Jitsu).
 
 Photos 1, 2, 3, 4: own images, saved in images/Bottom back mount/Back escape/.
+
+Merged with the old "Back escape (turn in to guard)" page.

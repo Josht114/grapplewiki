@@ -147,8 +147,7 @@
     },
     "bottom-back-mount": {
       "transitions": [
-        "back-escape",
-        "back-escape-guard"
+        "back-escape"
       ]
     },
     "bottom-turtle": {
