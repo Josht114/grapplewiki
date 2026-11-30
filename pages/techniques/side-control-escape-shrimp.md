@@ -62,12 +62,13 @@ Crossface and underhook, and keep your weight heavy on their hips.
 
 https://www.youtube.com/watch?v=KmgkfQ2HCrQ
 https://www.youtube.com/watch?v=1zY2DT7ufKM
+https://www.youtube.com/shorts/D5dWbjd-6P8
 
 ## Notes
 
 See [[Frames]].
 
-Videos: "BJJ - Shrimp from Side Control" (Focused Fight Team); "side control: escape to half guard" (FIT Jiu Jitsu Jordan/ Samy Aljamal), for the half guard outcome.
+Videos: "BJJ - Shrimp from Side Control" (Focused Fight Team); "side control: escape to half guard" (FIT Jiu Jitsu Jordan/ Samy Aljamal), for the half guard outcome; "Shrimp Escape drill." (Paulo Ribeiro), a short drill for the shrimp.
 
 Photos 1, 2, 3, 4: own images, saved in images/Bottom side control/Side control escape (frame & shrimp)/.
 
