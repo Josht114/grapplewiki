@@ -12,7 +12,7 @@ When the opponent escapes their back to the mat, follow over the top into mount.
 
 ## Key steps
 
-1. Feel them slide toward your bottom hook.
+1. Feel them slide toward the side of your arm under their armpit.
 2. Keep the top hook and swing your hips over.
 3. Land on their chest as their back hits the mat.
 4. Settle into mount.
@@ -20,13 +20,14 @@ When the opponent escapes their back to the mat, follow over the top into mount.
 ## Detailed breakdown
 
 ### Start: back control
-- They're escaping by sliding their shoulders to the mat on your bottom-hook side.
+- They're escaping by sliding their shoulders to the mat on the side of your arm under their armpit, and clearing your bottom hook.
 
-### 1. Feel them slide toward your bottom hook
+### 1. Feel them slide toward the side of your arm under their armpit
 - Their back is about to hit the mat; stop fighting it.
 
 ### 2. Keep the top hook and swing your hips over
-- Use your top leg to stay connected and swing your hips over them as they flatten.
+- They've cleared your bottom hook, so your top hook is your connection: keep it on their hip.
+- Use that top leg to swing your hips over them as they flatten.
 
 ### 3. Land on their chest as their back hits the mat
 - Come down chest to chest on top.
@@ -41,13 +42,13 @@ When the opponent escapes their back to the mat, follow over the top into mount.
 
 Turn into them as you land so they can't step over into mount.
 
-1. Clear the top hook first.
+1. Block their top leg so it can't swing over your hips.
 2. Turn your chest toward them as your back hits the mat.
 3. Put your knee between you to recover half guard.
 
 ## Images
 
-![1. Feel them slide toward your bottom hook](needed)
+![1. Feel them slide toward the side of your arm under their armpit](needed)
 ![2. Keep the top hook and swing your hips over](needed)
 ![3. Land on their chest as their back hits the mat](needed)
 ![4. Settle into mount](needed)

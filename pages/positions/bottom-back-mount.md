@@ -3,13 +3,13 @@ name: Bottom back mount
 side: bottom
 counterpart: top-back-mount
 ---
-Opponent has your back. Defend the neck first, clear a hook, and slide your back to the mat on the side of the bottom hook.
+Opponent has your back. Defend the neck first, slide your back to the mat on the side of the arm under your armpit, and clear the bottom hook.
 
 ## Key points
 
 1. Hand-fight the choke first; chin down.
-2. Slide your shoulders toward the side of their bottom hook.
-3. Clear the top hook and get your back to the mat.
+2. Slide your shoulders toward the side where their arm is under your armpit.
+3. Clear the bottom hook (closest to the floor) and get your back to the mat.
 4. Turn into them to finish the escape.
 
 ## Principles
@@ -19,7 +19,7 @@ Opponent has your back. Defend the neck first, clear a hook, and slide your back
 
 ### Base and posture
 - Chin down, shoulders shrugged up.
-- Scoot your hips away to slide your back to the mat on the side of the bottom hook, shoulders below theirs.
+- Scoot your hips away to slide your back to the mat on the side where their arm is under your armpit, shoulders below theirs.
 - Once your shoulders are on the mat, turn toward them, not toward the mat.
 
 ### Hands and arms
@@ -35,5 +35,5 @@ Opponent has your back. Defend the neck first, clear a hook, and slide your back
 
 ### Common mistakes
 - **Letting go of the choking arm to fight hooks:** they choke you.
-- **Falling to the top-hook side:** they keep the hooks or mount.
+- **Falling to the choking arm's side:** they keep the hooks or mount.
 - **Turning toward the mat:** you end up flattened with them still on your back.
