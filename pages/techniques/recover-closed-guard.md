@@ -45,3 +45,12 @@ Keep your hips back and don't let them pull you in.
 1. Keep your posture.
 2. Hips back.
 3. Control their knees and pass.
+
+## Video
+
+https://www.youtube.com/watch?v=ooN7_0_NfBg
+https://www.youtube.com/watch?v=9PRVVjBqZiY
+
+## Notes
+
+Videos: "How to Easily Set Up Closed Guard in BJJ" and "How to get to closed guard (in Modern Jiu Jitsu)" (JonThomasBJJ).
