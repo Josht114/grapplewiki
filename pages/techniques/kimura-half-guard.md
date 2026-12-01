@@ -14,7 +14,8 @@ Kimura on the opponent's posted arm from bottom half guard.
 1. Grab their wrist on the side they post.
 2. Sit up and thread your arm over their shoulder.
 3. Lock the figure-four on your own wrist.
-4. Fall back and rotate the arm behind them.
+4. Fall back to the mat, keeping the grip tight.
+5. Rotate the arm up behind their back to finish.
 
 ## Detailed breakdown
 
@@ -30,8 +31,11 @@ Kimura on the opponent's posted arm from bottom half guard.
 ### 3. Lock the figure-four on your own wrist
 - Grab your own wrist: the kimura grip.
 
-### 4. Fall back and rotate the arm behind them
-- Fall back and turn their hand up behind their back to finish, keeping their elbow bent.
+### 4. Fall back to the mat, keeping the grip tight
+- Fall back onto your back without letting the figure-four loosen.
+
+### 5. Rotate the arm up behind their back to finish
+- Turn their hand up behind their back to finish, keeping their elbow bent.
 
 ### Common mistakes
 - **Not sitting up enough:** your arm can't get over their shoulder.
@@ -49,7 +53,8 @@ Keep your hands off the mat near their body, and grab your belt if they lock the
 ![1. Grab their wrist on the side they post](needed)
 ![2. Sit up and thread your arm over their shoulder](needed)
 ![3. Lock the figure-four on your own wrist](needed)
-![4. Fall back and rotate the arm behind them](needed)
+![4. Fall back to the mat, keeping the grip tight](needed)
+![5. Rotate the arm up behind their back to finish](needed)
 
 ## Video
 

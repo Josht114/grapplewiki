@@ -14,7 +14,8 @@ Kimura from closed guard when the opponent posts a hand on the mat.
 1. Grip their wrist as they post.
 2. Sit up and thread your arm over their shoulder.
 3. Lock your own wrist.
-4. Fall back, hip out, and rotate the arm behind them.
+4. Fall back and hip out to the side of the trapped arm.
+5. Rotate the arm up behind their back to finish.
 
 ## Detailed breakdown
 
@@ -30,8 +31,11 @@ Kimura from closed guard when the opponent posts a hand on the mat.
 ### 3. Lock your own wrist
 - Grab your own wrist: the figure-four kimura grip.
 
-### 4. Fall back, hip out, and rotate the arm behind them
-- Fall back, hip out to the side of the trapped arm, re-close or keep your legs over their back, and rotate their arm up behind them.
+### 4. Fall back and hip out to the side of the trapped arm
+- Fall back to the mat and hip out to the side of the trapped arm, keeping your legs over their back so they can't roll out.
+
+### 5. Rotate the arm up behind their back to finish
+- Keep their elbow bent at 90° and turn their hand up behind their back.
 
 ### Common mistakes
 - **Not sitting up:** you can't reach over their shoulder.
@@ -50,7 +54,8 @@ Don't post your hands on the mat; grab your belt if they lock the grip.
 ![1. Grip their wrist as they post](needed)
 ![2. Sit up and thread your arm over their shoulder](needed)
 ![3. Lock your own wrist](needed)
-![4. Fall back, hip out, and rotate the arm behind them](needed)
+![4. Fall back and hip out to the side of the trapped arm](needed)
+![5. Rotate the arm up behind their back to finish](needed)
 
 ## Video
 

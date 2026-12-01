@@ -15,7 +15,8 @@ Takedown that attacks both legs, driving through the opponent.
 1. Set up with a level change.
 2. Penetration step deep between their feet.
 3. Wrap behind both knees with your head on their side.
-4. Drive forward and turn the corner to land on top.
+4. Drive forward off your back foot.
+5. Turn the corner to land on top.
 
 ## Detailed breakdown
 
@@ -31,8 +32,11 @@ Takedown that attacks both legs, driving through the opponent.
 ### 3. Wrap behind both knees with your head on their side
 - Wrap both arms behind their knees, your head on the outside of their body against their ribs.
 
-### 4. Drive forward and turn the corner to land on top
-- Drive forward with your legs, and turn toward your head's side so they fall to the mat.
+### 4. Drive forward off your back foot
+- Drive forward with your legs, stepping your back foot up so your hips stay under you.
+
+### 5. Turn the corner to land on top
+- Turn toward your head's side so they fall to the mat.
 - Land past their legs, ready for side control.
 
 ### Common mistakes
@@ -55,7 +59,8 @@ Once the shot is stopped, follow up with a [[Snap down]] to the [[Top front head
 ![1. Set up with a level change](needed)
 ![2. Penetration step deep between their feet](needed)
 ![3. Wrap behind both knees with your head on their side](needed)
-![4. Drive forward and turn the corner to land on top](needed)
+![4. Drive forward off your back foot](needed)
+![5. Turn the corner to land on top](needed)
 
 ## Video
 

@@ -13,9 +13,8 @@ Sit up from open guard and slide your feet in as butterfly hooks.
 ## Key steps
 
 1. Post on your hand and sit up.
-2. Bring your knees in.
-3. Slide both feet inside their thighs.
-4. Get an underhook.
+2. Bring your knees in and slide both feet inside their thighs.
+3. Get an underhook.
 
 ## Detailed breakdown
 
@@ -25,13 +24,11 @@ Sit up from open guard and slide your feet in as butterfly hooks.
 ### 1. Post on your hand and sit up
 - Post on one hand or elbow behind you and sit up toward them.
 
-### 2. Bring your knees in
+### 2. Bring your knees in and slide both feet inside their thighs
 - Pull your knees in close to your chest, so your shins are between you and them.
-
-### 3. Slide both feet inside their thighs
 - Slide both insteps in to hook the inside of their thighs: butterfly hooks.
 
-### 4. Get an underhook
+### 3. Get an underhook
 - Pummel an arm under their armpit and come chest to chest with your head high.
 
 ### Common mistakes
@@ -49,9 +46,8 @@ Push their head or shoulder back down as they sit up.
 ## Images
 
 ![1. Post on your hand and sit up](needed)
-![2. Bring your knees in](needed)
-![3. Slide both feet inside their thighs](needed)
-![4. Get an underhook](needed)
+![2. Bring your knees in and slide both feet inside their thighs](needed)
+![3. Get an underhook](needed)
 
 ## Video
 

@@ -14,8 +14,7 @@ Slide under the opponent's hips from half guard into deep half.
 
 1. Underhook their trapped leg.
 2. Turn your head and shoulders under their hips.
-3. Hug the leg with both arms.
-4. Keep your legs locked around it.
+3. Hug the leg with both arms, keeping your legs locked around it.
 
 ## Detailed breakdown
 
@@ -28,10 +27,8 @@ Slide under the opponent's hips from half guard into deep half.
 ### 2. Turn your head and shoulders under their hips
 - Turn onto your side and slide your head and shoulders under their hips, so you're under their center.
 
-### 3. Hug the leg with both arms
+### 3. Hug the leg with both arms, keeping your legs locked around it
 - Wrap both arms around that thigh, hugging it to your chest.
-
-### 4. Keep your legs locked around it
 - Keep your legs locked around their leg, so you're wrapped around it from underneath: deep half guard.
 
 ### Common mistakes
@@ -49,8 +46,7 @@ Keep your weight back over your hips and whizzer the arm.
 
 ![1. Underhook their trapped leg](needed)
 ![2. Turn your head and shoulders under their hips](needed)
-![3. Hug the leg with both arms](needed)
-![4. Keep your legs locked around it](needed)
+![3. Hug the leg with both arms, keeping your legs locked around it](needed)
 
 ## Video
 

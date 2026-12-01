@@ -12,26 +12,22 @@ From deep half, lift the opponent's far leg like a waiter's tray and tip them ov
 
 ## Key steps
 
-1. Establish deep half guard.
-2. Put a hand under their far leg.
-3. Lift the leg as you push into the trapped leg.
-4. Come up on top.
+1. Put a hand under their far leg.
+2. Lift the leg as you push into the trapped leg.
+3. Come up on top.
 
 ## Detailed breakdown
 
 ### Start: bottom deep half guard
 - You're under their hips, hugging their leg with both arms, your legs locked around it.
 
-### 1. Establish deep half guard
-- Get your head and shoulders under their hips and hug the trapped leg tight to your chest.
-
-### 2. Put a hand under their far leg
+### 1. Put a hand under their far leg
 - Reach one hand under their free leg, behind the knee or ankle, like holding a waiter's tray.
 
-### 3. Lift the leg as you push into the trapped leg
+### 2. Lift the leg as you push into the trapped leg
 - Lift the free leg up while you push with your legs into the trapped leg; with both legs taken, they tip over to the side.
 
-### 4. Come up on top
+### 3. Come up on top
 - Follow them as they fall, come up on top, and settle into half guard or pass.
 
 ### Common mistakes
@@ -48,10 +44,9 @@ Keep your weight forward and your free leg posted wide, so they can't lift it fr
 
 ## Images
 
-![1. Establish deep half guard](needed)
-![2. Put a hand under their far leg](needed)
-![3. Lift the leg as you push into the trapped leg](needed)
-![4. Come up on top](needed)
+![1. Put a hand under their far leg](needed)
+![2. Lift the leg as you push into the trapped leg](needed)
+![3. Come up on top](needed)
 
 ## Video
 

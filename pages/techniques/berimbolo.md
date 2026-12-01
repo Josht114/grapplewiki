@@ -15,7 +15,8 @@ Invert under the opponent from De La Riva to off-balance them and roll to their 
 1. DLR hook with a belt or pants grip on the far side.
 2. Off-balance them so they sit.
 3. Invert, using the DLR hook to steer their hips.
-4. Come up behind them and take the back.
+4. Come up behind them as their hips turn away.
+5. Seatbelt and insert your hooks.
 
 ## Detailed breakdown
 
@@ -33,8 +34,11 @@ Invert under the opponent from De La Riva to off-balance them and roll to their 
 - Roll onto your shoulders, swinging your hips over and under them, keeping the DLR hook in to turn their hips away from you.
 - Keep your chin tucked and roll across your shoulders, not your neck.
 
-### 4. Come up behind them and take the back
-- As your hips come through, your legs reach behind them; come up behind them, hooks in, and seatbelt.
+### 4. Come up behind them as their hips turn away
+- As your hips come through, your legs reach behind them and you come up sitting behind them.
+
+### 5. Seatbelt and insert your hooks
+- Lock a seatbelt and put both hooks in to finish the back take.
 
 ### Common mistakes
 - **Inverting before they sit:** a standing opponent just steps away. Off-balance them first.
@@ -54,7 +58,8 @@ Keep your hips square and your weight back so they can't tip you, and clear the 
 ![1. DLR hook with a belt or pants grip on the far side](needed)
 ![2. Off-balance them so they sit](needed)
 ![3. Invert, using the DLR hook to steer their hips](needed)
-![4. Come up behind them and take the back](needed)
+![4. Come up behind them as their hips turn away](needed)
+![5. Seatbelt and insert your hooks](needed)
 
 ## Video
 

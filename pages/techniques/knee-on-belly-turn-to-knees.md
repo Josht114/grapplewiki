@@ -14,8 +14,7 @@ Push the knee off and turn to your knees.
 
 1. Push the knee down.
 2. Turn onto your side.
-3. Come up to your knees.
-4. Elbows tight.
+3. Come up to your knees with your elbows tight.
 
 ## Detailed breakdown
 
@@ -28,10 +27,8 @@ Push the knee off and turn to your knees.
 ### 2. Turn onto your side
 - Turn onto your side, away from the knee, tucking your elbows in.
 
-### 3. Come up to your knees
+### 3. Come up to your knees with your elbows tight
 - Bring your knees under you and come up onto all fours.
-
-### 4. Elbows tight
 - Elbows tight to your knees and chin down, so they can't get a seatbelt or hooks; from turtle, look to recover guard or stand.
 
 ### Common mistakes
@@ -49,8 +46,7 @@ Follow and take the back.
 
 ![1. Push the knee down](needed)
 ![2. Turn onto your side](needed)
-![3. Come up to your knees](needed)
-![4. Elbows tight](needed)
+![3. Come up to your knees with your elbows tight](needed)
 
 ## Video
 

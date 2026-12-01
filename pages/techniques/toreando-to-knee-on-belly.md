@@ -14,8 +14,7 @@ Finish a toreando pass straight into knee on belly instead of side control.
 
 1. Push their legs aside with the toreando grips.
 2. Circle around to their side.
-3. Drop your knee onto their belly.
-4. Post the far leg wide.
+3. Drop your knee onto their belly and post the far leg wide.
 
 ## Detailed breakdown
 
@@ -28,10 +27,8 @@ Finish a toreando pass straight into knee on belly instead of side control.
 ### 2. Circle around to their side
 - Step quickly around to the opposite side from their legs.
 
-### 3. Drop your knee onto their belly
+### 3. Drop your knee onto their belly and post the far leg wide
 - Instead of dropping your chest, drop your near knee across their belly, shin angled, toes behind.
-
-### 4. Post the far leg wide
 - Post your far leg out wide for balance and grip the far collar or shoulder. You're on knee on belly.
 
 ### Common mistakes
@@ -50,8 +47,7 @@ Turn into them as they circle and push the knee down.
 
 ![1. Push their legs aside with the toreando grips](needed)
 ![2. Circle around to their side](needed)
-![3. Drop your knee onto their belly](needed)
-![4. Post the far leg wide](needed)
+![3. Drop your knee onto their belly and post the far leg wide](needed)
 
 ## Video
 

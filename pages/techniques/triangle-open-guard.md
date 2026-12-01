@@ -14,7 +14,8 @@ Triangle choke from open guard, usually off sleeve control or a spider guard.
 1. Control both sleeves or wrists.
 2. Push one arm in and pull the other out.
 3. Shoot your leg over their shoulder and across the neck.
-4. Lock the figure-four, angle off and squeeze.
+4. Lock the figure-four behind your knee.
+5. Angle off, pull the head down and squeeze.
 
 ## Detailed breakdown
 
@@ -31,8 +32,11 @@ Triangle choke from open guard, usually off sleeve control or a spider guard.
 ### 3. Shoot your leg over their shoulder and across the neck
 - Kick the leg on the side of the arm that's out over their shoulder and across the back of their neck.
 
-### 4. Lock the figure-four, angle off and squeeze
-- Hook that foot behind your other knee to lock the triangle, swing your body to the side at an angle, pull their head down and squeeze your knees.
+### 4. Lock the figure-four behind your knee
+- Hook that foot behind your other knee to lock the triangle.
+
+### 5. Angle off, pull the head down and squeeze
+- Swing your body to the side at an angle, pull their head down and squeeze your knees.
 
 ### Common mistakes
 - **Both arms in or both out:** it won't choke. One in, one out.
@@ -51,7 +55,8 @@ Keep both arms on the same side: never one in and one out.
 ![1. Control both sleeves or wrists](needed)
 ![2. Push one arm in and pull the other out](needed)
 ![3. Shoot your leg over their shoulder and across the neck](needed)
-![4. Lock the figure-four, angle off and squeeze](needed)
+![4. Lock the figure-four behind your knee](needed)
+![5. Angle off, pull the head down and squeeze](needed)
 
 ## Video
 
