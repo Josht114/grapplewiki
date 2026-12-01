@@ -48,10 +48,10 @@ Keep posture, keep both arms on the same side, and stack the opponent before the
 
 ## Images
 
-![1. Control one arm and push it to their belly while pulling the other arm](needed)
-![2. Shoot your leg over their shoulder and across the back of the neck](needed)
-![3. Angle off and lock the figure-four behind your knee](needed)
-![4. Pull the head down, squeeze the knees and lift the hips](needed)
+![1. Control one arm and push it to their belly while pulling the other arm (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Triangle%20choke/Control%20one%20arm%20and%20push%20it%20to%20their%20belly%20while%20pulling%20the%20other%20arm.png)
+![2. Shoot your leg over their shoulder and across the back of the neck (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Triangle%20choke/Shoot%20your%20leg%20over%20their%20shoulder%20and%20across%20the%20back%20of%20the%20neck.png)
+![3. Angle off and lock the figure-four behind your knee (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Triangle%20choke/Angle%20off%20and%20lock%20the%20figure-four%20behind%20your%20knee.png)
+![4. Pull the head down, squeeze the knees and lift the hips (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Triangle%20choke/Pull%20the%20head%20down%2C%20squeeze%20the%20knees%20and%20lift%20the%20hips.png)
 
 ## Video
 
@@ -62,3 +62,5 @@ https://www.youtube.com/watch?v=20j7LcZ5xRY
 Also available from [[Bottom spider guard]] and [[Bottom rubber guard]].
 
 Video: "How to do the Triangle In Jiu Jitsu" (Matt Arroyo Jiu Jitsu).
+
+Photos 1, 2, 3, 4: own images, saved in images/Bottom closed guard (kneeling)/Triangle choke/.
