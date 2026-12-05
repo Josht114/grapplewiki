@@ -1196,6 +1196,10 @@
     return saved.map(id => byId.get(id)).concat(inGame.filter(t => !seen.has(t.id)));
   }
   const studyLine = t => t.name + " (" + ((pages.get(t.from) || { name: t.from || "?" }).name) + ")";
+  // colour key: the starting position's home-table category (positive / neutral / negative) and sub vs transition
+  const SG_CAT_LABEL = { positive: "Advantageous", neutral: "Neutral", negative: "Disadvantageous" };
+  const sgCat = t => { const pl = (placements[t.from] || [])[0]; return pl && SG_CAT_LABEL[pl.cat] ? pl.cat : "neutral"; };
+  const sgKind = t => (t.col === "sub" ? "sub" : "transition");
 
   function viewStudyGuide() {
     const moves = studyGuideMoves();
@@ -1211,8 +1215,11 @@
         </div>
         <p class="sg-progress"><strong id="sgDone">${doneCount} of ${moves.length} done</strong></p>
         <p class="muted">Tick a move off when you've studied it. Drag a move, or use its ↑ ↓ buttons, to put them in the order you want to study them. Changes save automatically. <span id="sgStatus" role="status"></span></p>
+        <ul class="sg-legend" aria-label="Colour key">${["positive", "negative", "neutral"].flatMap(cat => ["sub", "transition"].map(kind => `
+          <li class="sg-${cat} sg-${kind}"><span class="sg-swatch" aria-hidden="true"></span>${SG_CAT_LABEL[cat]} position · ${kind === "sub" ? "submission" : "transition"}</li>`)).join("")}
+        </ul>
         <ol class="sg-list" id="sgList">${moves.map(t => `
-          <li draggable="true" data-id="${esc(t.id)}"${done.has(t.id) ? ' class="done"' : ""}>
+          <li draggable="true" data-id="${esc(t.id)}" class="sg-${sgCat(t)} sg-${sgKind(t)}${done.has(t.id) ? " done" : ""}" title="${SG_CAT_LABEL[sgCat(t)]} position · ${sgKind(t) === "sub" ? "submission" : "transition"}">
             <span class="sg-handle" aria-hidden="true">⋮⋮</span>
             <input type="checkbox" class="sg-check"${done.has(t.id) ? " checked" : ""} aria-label="Done: ${esc(studyLine(t))}">
             <span class="sg-name">${link(t.id)} <span class="muted">(${esc((pages.get(t.from) || { name: t.from || "?" }).name)})</span></span>
