@@ -48,10 +48,10 @@ Stopping pressure passes by keeping your knees between you and the opponent and 
 
 ## Images
 
-![1. Scoop both arms under their thighs](needed)
-![2. Lock your hands or grip the belt/collar](needed)
-![3. Stack their hips up over their shoulders](needed)
-![4. Walk around one side and drop into side control](needed)
+![1. Scoop both arms under their thighs (own image)](images/Top/Open%20guard/Double%20under%20pass/Scoop%20both%20arms%20under%20their%20thighs.png)
+![2. Lock your hands or grip the belt/collar (own image)](images/Top/Open%20guard/Double%20under%20pass/Lock%20your%20hands%20or%20grip%20the%20belt%20or%20collar.png)
+![3. Stack their hips up over their shoulders (own image)](images/Top/Open%20guard/Double%20under%20pass/Stack%20their%20hips%20up%20over%20their%20shoulders.png)
+![4. Walk around one side and drop into side control (own image)](images/Top/Open%20guard/Double%20under%20pass/Walk%20around%20one%20side%20and%20drop%20into%20side%20control.png)
 
 ## Video
 
@@ -60,3 +60,5 @@ https://www.youtube.com/watch?v=PizdshB63kw
 ## Notes
 
 Video: "Passing With Double Unders by Jeff Glover" (BJJ Fanatics).
+
+Photos 1, 2, 3, 4: own images, saved in images/Top/Open guard/Double under pass/.
