@@ -55,9 +55,10 @@ Keep your ankles locked and break their posture as they stand.
 ## Video
 
 https://www.youtube.com/watch?v=ec86htjh3eY
+https://www.youtube.com/watch?v=iSFdAn2j5tM
 
 ## Notes
 
-Video: "BJJ: Renzo Gracie's tip for opening any guard" (Gallerr).
+Videos: "BJJ: Renzo Gracie's tip for opening any guard" (Gallerr); "Kurt Osiander Move of the Week - Closed Guard Pass" (Kurt Osiander Move of the Week).
 
 Photos 1, 2, 3, 4: own images, saved in images/Top closed guard (kneeling)/Closed guard opening (standing)/.
