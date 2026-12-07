@@ -52,9 +52,9 @@ See [[Frames]], [[Pressure]] and [[Technical stand-up]].
 ## Images
 
 ![1. Grip both pant legs at the knees (own image)](images/Top/Open%20guard/Toreando%20pass/Grip%20both%20pant%20legs%20at%20the%20knees.png)
-![2. Push the legs to one side and down to the mat](needed)
-![3. Step around on the opposite side](needed)
-![4. Drop your chest to side control before they recover](needed)
+![2. Push the legs to one side and down to the mat (own image)](images/Top/Open%20guard/Toreando%20pass/Push%20the%20legs%20to%20one%20side%20and%20down%20to%20the%20mat.png)
+![3. Step around on the opposite side (own image)](images/Top/Open%20guard/Toreando%20pass/Step%20around%20on%20the%20opposite%20side.png)
+![4. Drop your chest to side control before they recover (own image)](images/Top/Open%20guard/Toreando%20pass/Drop%20your%20chest%20to%20side%20control%20before%20they%20recover.png)
 
 ## Video
 
@@ -64,4 +64,4 @@ https://www.youtube.com/watch?v=i9rA2rDb05k
 
 Video: "How to Toreando Pass Like Gordon Ryan" (Gordon Ryan).
 
-Photo 1: own image, saved in images/Top/Open guard/Toreando pass/.
+Photos 1, 2, 3, 4: own images, saved in images/Top/Open guard/Toreando pass/.
