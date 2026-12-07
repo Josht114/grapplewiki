@@ -47,10 +47,10 @@ Post your free hand wide and keep your posture, then pull the arm free if they s
 
 ## Images
 
-![1. Sit up onto your elbow, then your hand (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Kimura%20hip%20bump/Sit%20up%20onto%20your%20elbow%2C%20then%20your%20hand.png)
-![2. Reach your other arm over their shoulder (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Kimura%20hip%20bump/Reach%20your%20other%20arm%20over%20their%20shoulder.png)
-![3. Bump your hips up and into them to roll them over (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Kimura%20hip%20bump/Bump%20your%20hips%20up%20and%20into%20them%20to%20roll%20them%20over.png)
-![4. If they post their hand, switch to the kimura (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Kimura%20hip%20bump/If%20they%20post%20their%20hand%2C%20switch%20to%20the%20kimura.png)
+![1. Sit up onto your elbow, then your hand (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Kimura%20hip%20bump/Sit%20up%20onto%20your%20elbow%2C%20then%20your%20hand.png)
+![2. Reach your other arm over their shoulder (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Kimura%20hip%20bump/Reach%20your%20other%20arm%20over%20their%20shoulder.png)
+![3. Bump your hips up and into them to roll them over (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Kimura%20hip%20bump/Bump%20your%20hips%20up%20and%20into%20them%20to%20roll%20them%20over.png)
+![4. If they post their hand, switch to the kimura (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Kimura%20hip%20bump/If%20they%20post%20their%20hand%2C%20switch%20to%20the%20kimura.png)
 
 ## Video
 
@@ -60,4 +60,4 @@ https://www.youtube.com/watch?v=CCos35cv5T8
 
 Video: "The Kimura Hip Bump Sweep - Kimura Combo" (The Grappling Academy).
 
-Photos 1, 2, 3, 4: own images, saved in images/Bottom closed guard (kneeling)/Kimura hip bump/.
+Photos 1, 2, 3, 4: own images, saved in images/Bottom/Closed guard (kneeling)/Kimura hip bump/.

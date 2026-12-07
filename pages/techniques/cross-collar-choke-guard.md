@@ -47,10 +47,10 @@ Keep your posture and strip the first grip before the second arrives.
 
 ## Images
 
-![1. Break their posture with your legs (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Cross%20collar%20choke%20%28closed%20guard%29/Break%20their%20posture%20with%20your%20legs.png)
-![2. Feed one hand deep into their collar (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Cross%20collar%20choke%20%28closed%20guard%29/Feed%20one%20hand%20deep%20into%20their%20collar.png)
-![3. Get the second grip on the other collar (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Cross%20collar%20choke%20%28closed%20guard%29/Get%20the%20second%20grip%20on%20the%20other%20collar.png)
-![4. Pull your elbows out and down to finish (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Cross%20collar%20choke%20%28closed%20guard%29/Pull%20your%20elbows%20out%20and%20down%20to%20finish.png)
+![1. Break their posture with your legs (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Cross%20collar%20choke%20%28closed%20guard%29/Break%20their%20posture%20with%20your%20legs.png)
+![2. Feed one hand deep into their collar (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Cross%20collar%20choke%20%28closed%20guard%29/Feed%20one%20hand%20deep%20into%20their%20collar.png)
+![3. Get the second grip on the other collar (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Cross%20collar%20choke%20%28closed%20guard%29/Get%20the%20second%20grip%20on%20the%20other%20collar.png)
+![4. Pull your elbows out and down to finish (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Cross%20collar%20choke%20%28closed%20guard%29/Pull%20your%20elbows%20out%20and%20down%20to%20finish.png)
 
 ## Video
 
@@ -60,4 +60,4 @@ https://www.youtube.com/watch?v=Krl3t53gVYY
 
 Video: "Mechanics of cross collar choke from closed guard" (JeanJacquesMachado).
 
-Photos 1, 2, 3, 4: own images, saved in images/Bottom closed guard (kneeling)/Cross collar choke (closed guard)/.
+Photos 1, 2, 3, 4: own images, saved in images/Bottom/Closed guard (kneeling)/Cross collar choke (closed guard)/.

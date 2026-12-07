@@ -53,10 +53,10 @@ Crossface and underhook, and keep your weight heavy on their hips.
 
 ## Images
 
-![1. Frame one forearm on the neck, the other hand on the hip (own image)](images/Bottom%20side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/Frame%20one%20forearm%20on%20the%20neck%20the%20other%20hand%20on%20the%20hip.png)
-![2. Bridge into them to lift their weight (own image)](images/Bottom%20side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/Bridge%20into%20them%20to%20lift%20their%20weight.png)
-![3. Shrimp away to create space (own image)](images/Bottom%20side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/Shrimp%20away%20to%20create%20space.png)
-![4. Slide your knee into the gap and recover guard (own image)](images/Bottom%20side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/Slide%20your%20knee%20into%20the%20gap%20and%20recover%20guard.png)
+![1. Frame one forearm on the neck, the other hand on the hip (own image)](images/Bottom/Side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/Frame%20one%20forearm%20on%20the%20neck%20the%20other%20hand%20on%20the%20hip.png)
+![2. Bridge into them to lift their weight (own image)](images/Bottom/Side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/Bridge%20into%20them%20to%20lift%20their%20weight.png)
+![3. Shrimp away to create space (own image)](images/Bottom/Side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/Shrimp%20away%20to%20create%20space.png)
+![4. Slide your knee into the gap and recover guard (own image)](images/Bottom/Side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/Slide%20your%20knee%20into%20the%20gap%20and%20recover%20guard.png)
 
 ## Video
 
@@ -70,6 +70,6 @@ See [[Frames]].
 
 Videos: "BJJ - Shrimp from Side Control" (Focused Fight Team); "side control: escape to half guard" (FIT Jiu Jitsu Jordan/ Samy Aljamal), for the half guard outcome; "Shrimp Escape drill." (Paulo Ribeiro), a short drill for the shrimp.
 
-Photos 1, 2, 3, 4: own images, saved in images/Bottom side control/Side control escape (frame & shrimp)/.
+Photos 1, 2, 3, 4: own images, saved in images/Bottom/Side control/Side control escape (frame & shrimp)/.
 
 Merged with the old "Side control escape (knee in to half guard)" page.

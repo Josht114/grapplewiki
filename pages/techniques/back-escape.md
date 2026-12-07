@@ -58,10 +58,10 @@ Lock a body triangle and follow their hips as they slide.
 
 ## Images
 
-![1. Two-on-one the choking arm and keep your chin down (own image)](images/Bottom%20back%20mount/Back%20escape/Two-on-one%20the%20choking%20arm%20and%20keep%20your%20chin%20down.png)
-![2. Slide your shoulders to the mat on the side where their arm is under your armpit (own image)](images/Bottom%20back%20mount/Back%20escape/Slide%20your%20shoulders%20to%20the%20mat%20on%20the%20side%20of%20their%20bottom%20hook.png)
-![3. Clear the bottom hook (closest to the floor) with your hand or leg (own image)](images/Bottom%20back%20mount/Back%20escape/Clear%20the%20top%20hook%20with%20your%20hand%20or%20leg.png)
-![4. Turn in and end on top in their half guard (own image)](images/Bottom%20back%20mount/Back%20escape/Turn%20in%20and%20end%20on%20top%20in%20their%20half%20guard.png)
+![1. Two-on-one the choking arm and keep your chin down (own image)](images/Bottom/Back%20mount/Back%20escape/Two-on-one%20the%20choking%20arm%20and%20keep%20your%20chin%20down.png)
+![2. Slide your shoulders to the mat on the side where their arm is under your armpit (own image)](images/Bottom/Back%20mount/Back%20escape/Slide%20your%20shoulders%20to%20the%20mat%20on%20the%20side%20of%20their%20bottom%20hook.png)
+![3. Clear the bottom hook (closest to the floor) with your hand or leg (own image)](images/Bottom/Back%20mount/Back%20escape/Clear%20the%20top%20hook%20with%20your%20hand%20or%20leg.png)
+![4. Turn in and end on top in their half guard (own image)](images/Bottom/Back%20mount/Back%20escape/Turn%20in%20and%20end%20on%20top%20in%20their%20half%20guard.png)
 
 ## Video
 
@@ -71,6 +71,6 @@ https://www.youtube.com/watch?v=N6lKNqUOZoY
 
 Video: "How to Escape the Back EVERY TIME" (Matt Arroyo Jiu Jitsu).
 
-Photos 1, 2, 3, 4: own images, saved in images/Bottom back mount/Back escape/.
+Photos 1, 2, 3, 4: own images, saved in images/Bottom/Back mount/Back escape/.
 
 Merged with the old "Back escape (turn in to guard)" page.

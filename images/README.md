@@ -4,12 +4,14 @@ Put your own photos here (.jpg, .jpeg, .png, .gif, .webp or .avif) and add them 
 
 ## Folders
 
-Every wiki page has its own folder, named after the page and grouped by position:
+Every wiki page has its own folder, named after the page, in three levels: `Top` / `Bottom` / `Standing` / `50-50` / `Concepts`, then the position, then the move.
 
 | Page | Its folder |
 | --- | --- |
-| A position, e.g. Bottom side control | `images/Bottom side control/` |
-| A move, e.g. Side control escape (frame & shrimp) | `images/Bottom side control/Side control escape (frame & shrimp)/` (inside the position the move starts from) |
+| A top or bottom position, e.g. Bottom side control | `images/Bottom/Side control/` (named without "Top" or "Bottom") |
+| A variation, e.g. Bottom half guard (deep half) | `images/Bottom/Half guard (deep half)/` (its own folder, next to `Half guard`) |
+| A move, e.g. Side control escape (frame & shrimp) | `images/Bottom/Side control/Side control escape (frame & shrimp)/` (inside the position the move starts from) |
+| A neutral position and its moves, e.g. Double leg | `images/Standing/Double leg/`, `images/50-50/50-50 entry/` |
 | A concept, e.g. Frames | `images/Concepts/Frames/` |
 
 Characters Windows doesn't allow in folder names become `-`, so *50/50* is `images/50-50/`. The `.gitkeep` file in each folder just keeps the empty folder in Git.
@@ -23,7 +25,7 @@ node image-folders.js
 ## Adding a photo to a page
 
 ```markdown
-![1. Frame one forearm on the neck, the other hand on the hip (own image)](images/Bottom%20side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/frame.png)
+![1. Frame one forearm on the neck, the other hand on the hip (own image)](images/Bottom/Side%20control/Side%20control%20escape%20%28frame%20%26%20shrimp%29/frame.png)
 ```
 
 - In the link, write a space as `%20`, `&` as `%26`, `'` as `%27`, `(` as `%28`, `)` as `%29` and `,` as `%2C`. Other characters (except letters, digits, `-`, `_` and `.`) aren't allowed, so keep them out of file names.

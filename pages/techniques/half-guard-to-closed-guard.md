@@ -47,10 +47,10 @@ Keep your hips heavy and your knee tight to theirs so their leg can't come throu
 
 ## Images
 
-![1. Frame to make space (own image)](images/Bottom%20half%20guard/Half%20guard%20to%20closed%20guard/Frame%20to%20make%20space.png)
-![2. Pull your inside knee through (own image)](images/Bottom%20half%20guard/Half%20guard%20to%20closed%20guard/Pull%20your%20inside%20knee%20through.png)
-![3. Bring both legs around their waist (own image)](images/Bottom%20half%20guard/Half%20guard%20to%20closed%20guard/Bring%20both%20legs%20around%20their%20waist.png)
-![4. Lock your ankles (own image)](images/Bottom%20half%20guard/Half%20guard%20to%20closed%20guard/Lock%20your%20ankles.png)
+![1. Frame to make space (own image)](images/Bottom/Half%20guard/Half%20guard%20to%20closed%20guard/Frame%20to%20make%20space.png)
+![2. Pull your inside knee through (own image)](images/Bottom/Half%20guard/Half%20guard%20to%20closed%20guard/Pull%20your%20inside%20knee%20through.png)
+![3. Bring both legs around their waist (own image)](images/Bottom/Half%20guard/Half%20guard%20to%20closed%20guard/Bring%20both%20legs%20around%20their%20waist.png)
+![4. Lock your ankles (own image)](images/Bottom/Half%20guard/Half%20guard%20to%20closed%20guard/Lock%20your%20ankles.png)
 
 ## Video
 
@@ -61,4 +61,4 @@ https://www.youtube.com/watch?v=AJxbjJv_fFw
 
 Videos: "Getting to closed guard from half guard (Lachlan Giles)" (Absolute MMA St Kilda - Melbourne); "Transitioning from Half Guard to Closed Guard" (Coach Jordan).
 
-Photos 1, 2, 3, 4: own images, saved in images/Bottom half guard/Half guard to closed guard/.
+Photos 1, 2, 3, 4: own images, saved in images/Bottom/Half guard/Half guard to closed guard/.

@@ -48,10 +48,10 @@ Post your hand and foot wide on the side they bridge toward.
 
 ## Images
 
-![1. Trap their arm by hugging it to your chest (own image)](images/Bottom%20mount/Trap%20and%20roll%20%28upa%29/trap%20and%20roll%20-%20trap.png)
-![2. Trap their foot on the same side with your foot (own image)](images/Bottom%20mount/Trap%20and%20roll%20%28upa%29/trap%20and%20roll%20-%20trap%20leg.png)
-![3. Bridge high over the trapped shoulder (own image)](images/Bottom%20mount/Trap%20and%20roll%20%28upa%29/trap%20and%20roll%20-%20roll.png)
-![4. Land in their closed guard with good posture (own image)](images/Bottom%20mount/Trap%20and%20roll%20%28upa%29/trap%20and%20roll%20-%20finish.png)
+![1. Trap their arm by hugging it to your chest (own image)](images/Bottom/Mount/Trap%20and%20roll%20%28upa%29/trap%20and%20roll%20-%20trap.png)
+![2. Trap their foot on the same side with your foot (own image)](images/Bottom/Mount/Trap%20and%20roll%20%28upa%29/trap%20and%20roll%20-%20trap%20leg.png)
+![3. Bridge high over the trapped shoulder (own image)](images/Bottom/Mount/Trap%20and%20roll%20%28upa%29/trap%20and%20roll%20-%20roll.png)
+![4. Land in their closed guard with good posture (own image)](images/Bottom/Mount/Trap%20and%20roll%20%28upa%29/trap%20and%20roll%20-%20finish.png)
 
 ## Video
 
@@ -63,4 +63,4 @@ Not to be confused with the [[Arm roll (turtle)]].
 
 Video: "How To Escape the Mount: Upa Trap And Roll BJJ Mount Escape" (Pure Art BJJ Portsmouth).
 
-Photos 1, 2, 3, 4: own images, saved in images/Bottom mount/Trap and roll (upa)/.
+Photos 1, 2, 3, 4: own images, saved in images/Bottom/Mount/Trap and roll (upa)/.

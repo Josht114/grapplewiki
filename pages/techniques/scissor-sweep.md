@@ -49,10 +49,10 @@ Step your leg over the chopping leg and keep your weight centred.
 
 ## Images
 
-![1. Grip collar and same-side sleeve (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Scissor%20sweep/Grip%20collar%20and%20same-side%20sleeve.png)
-![2. Shrimp out and put your shin across their belly (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Scissor%20sweep/Shrimp%20out%20and%20put%20your%20shin%20across%20their%20belly.png)
-![3. Drop your bottom leg against their knee (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Scissor%20sweep/Drop%20your%20bottom%20leg%20against%20their%20knee.png)
-![4. Pull them forward, scissor your legs and roll to mount (own image)](images/Bottom%20closed%20guard%20%28kneeling%29/Scissor%20sweep/Pull%20them%20forward%2C%20scissor%20your%20legs%20and%20roll%20to%20mount.png)
+![1. Grip collar and same-side sleeve (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Scissor%20sweep/Grip%20collar%20and%20same-side%20sleeve.png)
+![2. Shrimp out and put your shin across their belly (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Scissor%20sweep/Shrimp%20out%20and%20put%20your%20shin%20across%20their%20belly.png)
+![3. Drop your bottom leg against their knee (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Scissor%20sweep/Drop%20your%20bottom%20leg%20against%20their%20knee.png)
+![4. Pull them forward, scissor your legs and roll to mount (own image)](images/Bottom/Closed%20guard%20%28kneeling%29/Scissor%20sweep/Pull%20them%20forward%2C%20scissor%20your%20legs%20and%20roll%20to%20mount.png)
 
 ## Video
 
@@ -63,4 +63,4 @@ https://www.youtube.com/watch?v=UBf7uF5x8GQ
 
 Videos: "Scissor Sweep From Overhook Closed Guard" (Cobrinha Brazilian Jiu-Jitsu & Fitness); "Scissor Sweep for BJJ White Belts (Try These Adjustments)" (Chewjitsu).
 
-Photos 1, 2, 3, 4: own images, saved in images/Bottom closed guard (kneeling)/Scissor sweep/.
+Photos 1, 2, 3, 4: own images, saved in images/Bottom/Closed guard (kneeling)/Scissor sweep/.

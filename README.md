@@ -24,7 +24,7 @@ Then open <http://localhost:8417>. The server only listens on your own computer.
 | `pages/techniques/*.md` | One file per technique (subs and transitions), including its defense |
 | `pages/concepts/*.md` | One file per concept page |
 | `wiki.json` | Home grid layout, redirects for renamed pages, wanted pages |
-| `images/` | Your own photos: a folder per position, with a folder per move inside it (see `images/README.md`) |
+| `images/` | Your own photos: `Top`, `Bottom`, `Standing`, `50-50` and `Concepts`, then a folder per position, then a folder per move (see `images/README.md`) |
 | `image-folders.js` | Run `node image-folders.js` after adding, renaming or moving pages: it puts each page's photos in the folder named after it |
 | `study-guide.json` | The order of moves on the Study guide page, and which ones you've ticked off |
 | `study-guide-merge.js` | Used by `setup.bat`: combines Study guide ticks made on this computer with GitHub's copy when pulling |

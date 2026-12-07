@@ -101,15 +101,23 @@
   function safeUrl(u) {
     try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : null; } catch (e) { return null; }
   }
-  // Each page's photos have a folder named after the page: images/<Position name>/ for a position,
-  // images/<Position name>/<Move name>/ for a move (under the position it starts from), images/Concepts/<Name>/
-  // for a concept. Same rule as imageFolder() in image-folders.js, which moves the folders when pages change.
+  // Each page's photos have a folder named after the page: images/Top/<Position>/ or images/Bottom/<Position>/
+  // (the name without "Top"/"Bottom") for a position, images/<Name>/ for a neutral position (Standing, 50-50),
+  // <position's folder>/<Move name>/ for a move (under the position it starts from), images/Concepts/<Name>/ for
+  // a concept. Same rule as folderOf() in image-folders.js, which moves the folders when pages change.
   const folderName = name => String(name).replace(/[\\/:*?"<>|]/g, "-").replace(/\s+/g, " ").trim().replace(/[. ]+$/, "");
+  function positionFolder(pos) {
+    const side = pos.side === "top" ? "Top" : pos.side === "bottom" ? "Bottom" : null;
+    if (!side) return folderName(pos.name);
+    let rest = String(pos.name).replace(new RegExp("^" + side + "\\s+", "i"), "");
+    rest = rest.charAt(0).toUpperCase() + rest.slice(1);
+    return side + "/" + folderName(rest);
+  }
   function imageFolder(p) {
     if (p.kind === "concept") return "images/Concepts/" + folderName(p.name);
-    if (p.kind === "position") return "images/" + folderName(p.name);
+    if (p.kind === "position") return "images/" + positionFolder(p);
     const from = pages.get(p.from);
-    return "images/" + folderName(from ? from.name : p.from || "Other") + "/" + folderName(p.name);
+    return "images/" + (from ? positionFolder(from) : folderName(p.from || "Other")) + "/" + folderName(p.name);
   }
   // Your own photos live in the project's images/ folder and are written as "images/<file>" (same rule as pagefile.js).
   const LOCAL_IMAGE_RE = /^images\/(?:[A-Za-z0-9_-](?:[A-Za-z0-9._-]|%2[06789C])*\/)*[A-Za-z0-9_-](?:[A-Za-z0-9._-]|%2[06789C])*\.(?:jpe?g|png|gif|webp|avif)$/i;

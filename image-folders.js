@@ -1,8 +1,11 @@
 // Puts every page's photos in a folder named after the page, and fixes the photo paths on the pages to match:
 //
-//   images/<Position name>/                  a position's own photos, e.g. images/Bottom side control/
-//   images/<Position name>/<Move name>/      a move's photos, under the position it starts from (its "from"),
-//                                            e.g. images/Bottom side control/Side control escape (frame & shrimp)/
+//   images/<Top|Bottom>/<Position>/          a top or bottom position's own photos, named without "Top"/"Bottom",
+//                                            e.g. images/Bottom/Side control/ for Bottom side control,
+//                                            images/Bottom/Half guard (deep half)/ for Bottom half guard (deep half)
+//   images/<Neutral position>/               a neutral position's own photos, e.g. images/Standing/, images/50-50/
+//   <position's folder>/<Move name>/         a move's photos, under the position it starts from (its "from"),
+//                                            e.g. images/Bottom/Side control/Side control escape (frame & shrimp)/
 //   images/Concepts/<Concept name>/          a concept's photos
 //
 // Run it after adding, renaming, moving or deleting a page:   node image-folders.js
@@ -42,11 +45,20 @@ for (const [kind, dir] of Object.entries(KINDS)) {
   }
 }
 const byId = new Map(pages.map(p => [p.id, p]));
+// A position's folder: images/Top/<name without "Top ">, images/Bottom/<name without "Bottom ">, or for a
+// neutral position images/<name>. app.js has the same rule (positionFolder / imageFolder); keep the two the same.
+function positionFolder(pos) {
+  const side = pos.side === "top" ? "Top" : pos.side === "bottom" ? "Bottom" : null;
+  if (!side) return [folderName(pos.name)];
+  let rest = String(pos.name).replace(new RegExp("^" + side + "\\s+", "i"), "");
+  rest = rest.charAt(0).toUpperCase() + rest.slice(1);
+  return [side, folderName(rest)];
+}
 function folderOf(p) {
   if (p.kind === "concept") return path.join(IMAGES, "Concepts", folderName(p.name));
-  if (p.kind === "position") return path.join(IMAGES, folderName(p.name));
+  if (p.kind === "position") return path.join(IMAGES, ...positionFolder(p));
   const from = byId.get(p.from);
-  return path.join(IMAGES, folderName(from ? from.name : p.from || "Other"), folderName(p.name));
+  return path.join(IMAGES, ...(from ? positionFolder(from) : [folderName(p.from || "Other")]), folderName(p.name));
 }
 
 // ---- plan the moves ----

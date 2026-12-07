@@ -48,10 +48,10 @@ Stay low and heavy, and block their knee from sliding through.
 
 ## Images
 
-![1. Frame your forearm on their hip (own image)](images/Bottom%20mount/Mount%20escape/mount%20escape%20-%20frame.png)
-![2. Bridge to make space (own image)](images/Bottom%20mount/Mount%20escape/mount%20escape%20-%20bridge.png)
-![3. Shrimp away and slide your elbow to your knee (own image)](images/Bottom%20mount/Mount%20escape/mount%20escape%20-%20shrimp.png)
-![4. Pull your knee through and trap their leg in half guard (own image)](images/Bottom%20mount/Mount%20escape/mount%20escape%20-%20shrimp%20to%20half%20guard.png)
+![1. Frame your forearm on their hip (own image)](images/Bottom/Mount/Mount%20escape/mount%20escape%20-%20frame.png)
+![2. Bridge to make space (own image)](images/Bottom/Mount/Mount%20escape/mount%20escape%20-%20bridge.png)
+![3. Shrimp away and slide your elbow to your knee (own image)](images/Bottom/Mount/Mount%20escape/mount%20escape%20-%20shrimp.png)
+![4. Pull your knee through and trap their leg in half guard (own image)](images/Bottom/Mount/Mount%20escape/mount%20escape%20-%20shrimp%20to%20half%20guard.png)
 
 ## Video
 
@@ -61,4 +61,4 @@ https://www.youtube.com/watch?v=PItD1wkwU5g
 
 Video: "How To Mount Escape ANYONE In BJJ" (Tyler Spangler).
 
-Photos 1, 2, 3, 4: own images, saved in images/Bottom mount/Mount escape/.
+Photos 1, 2, 3, 4: own images, saved in images/Bottom/Mount/Mount escape/.
