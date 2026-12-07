@@ -50,10 +50,10 @@ Stopping pressure passes by keeping your knees between you and the opponent and 
 
 ## Images
 
-![1. Control the near leg's pant or knee](needed)
-![2. Cut your knee across their thigh toward the mat](needed)
-![3. Get an underhook or crossface](needed)
-![4. Free the trailing foot and settle into side control](needed)
+![1. Control the near leg's pant or knee (own image)](images/Top/Open%20guard/Knee%20cut%20pass/Control%20the%20near%20leg%27s%20pant%20or%20knee.png)
+![2. Cut your knee across their thigh toward the mat (own image)](images/Top/Open%20guard/Knee%20cut%20pass/Cut%20your%20knee%20across%20their%20thigh%20toward%20the%20mat.png)
+![3. Get an underhook or crossface (own image)](images/Top/Open%20guard/Knee%20cut%20pass/Get%20an%20underhook%20or%20crossface.png)
+![4. Free the trailing foot and settle into side control (own image)](images/Top/Open%20guard/Knee%20cut%20pass/Free%20the%20trailing%20foot%20and%20settle%20into%20side%20control.png)
 
 ## Video
 
@@ -62,3 +62,5 @@ https://www.youtube.com/watch?v=P9NWlCDSV4A
 ## Notes
 
 Video: "How to Force The Knee Cut Pass vs Any Guard" (JonThomasBJJ).
+
+Photos 1, 2, 3, 4: own images, saved in images/Top/Open guard/Knee cut pass/.
