@@ -464,6 +464,19 @@ main.wide { max-width: 1680px; }
 .sg-progress p { margin: 0 0 6px; }
 .sg-bar { height: 10px; border-radius: 5px; background: var(--border); overflow: hidden; }
 .sg-bar span { display: block; height: 100%; background: var(--cat-positive); border-radius: 5px; transition: width 0.3s; }
+/* To add page: moves not in the wiki yet */
+.ta-page { max-width: 820px; }
+.ta-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+.ta-filter { font-size: 14px; color: var(--muted); cursor: pointer; }
+.ta-group h2 { margin-top: 22px; }
+.ta-moves { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.ta-moves li { display: flex; align-items: flex-start; gap: 12px; padding: 7px 10px; border: 1px solid var(--border); border-left-width: 4px; border-radius: 8px; }
+.ta-check { display: flex; align-items: center; gap: 6px; flex: none; width: 76px; font-size: 13px; cursor: pointer; padding-top: 1px; }
+.ta-check input { width: 18px; height: 18px; margin: 0; accent-color: var(--cat-positive); cursor: pointer; }
+.ta-name { flex: 1; font-size: 14px; }
+.ta-only li:not(.ticked) { display: none; }
+.ta-moves li[class*="sg-"] { border-left-color: var(--sg-c); background: color-mix(in srgb, var(--sg-c) 8%, var(--surface)); }
+.ta-moves li.ticked { border-color: var(--sg-c); background: color-mix(in srgb, var(--sg-c) 22%, var(--surface)); }
 .sg-btns { display: flex; gap: 4px; }
 .sg-move { font: inherit; width: 30px; height: 28px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--text); cursor: pointer; }
 .sg-move:hover { border-color: var(--text); }

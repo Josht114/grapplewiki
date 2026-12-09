@@ -32,6 +32,8 @@ The **Study guide** page (`#/study-guide`, `viewStudyGuide()` / `wireStudyGuide(
 
 The **Quiz** page (`#/quiz`, `viewQuiz()` / `quizQuestions()` / `wireQuiz()` in `app.js`) asks multiple-choice questions about the submissions in the same game (`currentGamePicks()`), built from each submission's page: its position, its summary (with the move's name hidden), its first key step and the first sentence of its Defense. Wrong answers come from the other submissions in the game, so keeping those page sections filled in keeps the quiz working; it needs no separate updating.
 
+The **To add** page (`#/to-add`, `viewToAdd()` / `wireToAdd()` in `app.js`) lists common BJJ moves that aren't in the wiki yet, grouped by starting position, each with a **To add** checkbox. The list and the ticks are in `move-ideas.json` (`{ toAdd: [id, ...], moves: [{ id, name, from, col, note }] }`; the page saves only `toAdd`, through `PUT /api/move-ideas`). A move drops off the page by itself once a technique page with the same name or id exists. When the user asks for the ticked moves to be added, make each a page to the standard below; leave the entry in the file. Never change `toAdd` yourself, and only add to `moves` moves not already in the wiki, with a `from` that is a real position id.
+
 After any such change, check that every id in `layout` and `simpleLayout` has a file in `pages/positions/`, and run `node image-folders.js` so the photo folders follow the page names.
 
 ## Project conventions

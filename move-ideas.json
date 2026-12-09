@@ -1,0 +1,803 @@
+{
+  "toAdd": [],
+  "moves": [
+    {
+      "id": "fireman-s-carry",
+      "name": "Fireman's carry",
+      "from": "standing",
+      "col": "transition",
+      "note": "Duck under an arm, grab a leg and roll them over your shoulders."
+    },
+    {
+      "id": "high-crotch",
+      "name": "High crotch",
+      "from": "standing",
+      "col": "transition",
+      "note": "Single leg with your head outside, lifting the leg high."
+    },
+    {
+      "id": "duck-under",
+      "name": "Duck under",
+      "from": "standing",
+      "col": "transition",
+      "note": "Slip under their arm to their back."
+    },
+    {
+      "id": "collar-drag-standing",
+      "name": "Collar drag (standing)",
+      "from": "standing",
+      "col": "transition",
+      "note": "Pull their head down past you and go behind."
+    },
+    {
+      "id": "russian-tie-to-back-take",
+      "name": "Russian tie to back take",
+      "from": "standing",
+      "col": "transition",
+      "note": "Two-on-one the arm and step behind them."
+    },
+    {
+      "id": "sprawl",
+      "name": "Sprawl",
+      "from": "standing",
+      "col": "transition",
+      "note": "Stop their shot and land on a front headlock."
+    },
+    {
+      "id": "lateral-drop",
+      "name": "Lateral drop",
+      "from": "standing",
+      "col": "transition",
+      "note": "Over-under throw, dropping to the side."
+    },
+    {
+      "id": "kouchi-gari",
+      "name": "Kouchi gari",
+      "from": "standing",
+      "col": "transition",
+      "note": "Small inside reap of the heel."
+    },
+    {
+      "id": "kosoto-gari",
+      "name": "Kosoto gari",
+      "from": "standing",
+      "col": "transition",
+      "note": "Small outside reap of the heel."
+    },
+    {
+      "id": "o-goshi",
+      "name": "O goshi",
+      "from": "standing",
+      "col": "transition",
+      "note": "Basic hip throw with an arm round the waist."
+    },
+    {
+      "id": "harai-goshi",
+      "name": "Harai goshi",
+      "from": "standing",
+      "col": "transition",
+      "note": "Sweeping hip throw."
+    },
+    {
+      "id": "tai-otoshi",
+      "name": "Tai otoshi",
+      "from": "standing",
+      "col": "transition",
+      "note": "Body drop over your blocking leg."
+    },
+    {
+      "id": "koshi-guruma",
+      "name": "Koshi guruma",
+      "from": "standing",
+      "col": "transition",
+      "note": "Headlock hip throw."
+    },
+    {
+      "id": "tomoe-nage",
+      "name": "Tomoe nage",
+      "from": "standing",
+      "col": "transition",
+      "note": "Sacrifice throw with a foot on their hips."
+    },
+    {
+      "id": "kata-guruma",
+      "name": "Kata guruma",
+      "from": "standing",
+      "col": "transition",
+      "note": "Shoulder wheel: carry them across your shoulders."
+    },
+    {
+      "id": "imanari-roll",
+      "name": "Imanari roll",
+      "from": "standing",
+      "col": "transition",
+      "note": "Rolling entry straight into a leg entanglement (no-gi)."
+    },
+    {
+      "id": "flying-arm-bar",
+      "name": "Flying arm bar",
+      "from": "standing",
+      "col": "sub",
+      "note": "Jump to guard straight into an arm bar."
+    },
+    {
+      "id": "flying-triangle",
+      "name": "Flying triangle",
+      "from": "standing",
+      "col": "sub",
+      "note": "Jump to guard straight into a triangle."
+    },
+    {
+      "id": "hip-bump-sweep",
+      "name": "Hip bump sweep",
+      "from": "bottom-closed-guard-kneeling",
+      "col": "transition",
+      "note": "Sit up, post a hand and bump them over to mount."
+    },
+    {
+      "id": "pendulum-sweep-overhead",
+      "name": "Pendulum sweep (overhead)",
+      "from": "bottom-closed-guard-kneeling",
+      "col": "transition",
+      "note": "Pull them overhead and roll over to mount."
+    },
+    {
+      "id": "collar-drag-closed-guard",
+      "name": "Collar drag (closed guard)",
+      "from": "bottom-closed-guard-kneeling",
+      "col": "transition",
+      "note": "Pull their head past you and take the back."
+    },
+    {
+      "id": "rubber-guard-entry",
+      "name": "Rubber guard entry",
+      "from": "bottom-closed-guard-kneeling",
+      "col": "transition",
+      "note": "Clamp your shin across their back to break posture."
+    },
+    {
+      "id": "wrist-lock-closed-guard",
+      "name": "Wrist lock (closed guard)",
+      "from": "bottom-closed-guard-kneeling",
+      "col": "sub",
+      "note": "Bend their posted wrist against your chest."
+    },
+    {
+      "id": "ezekiel-closed-guard",
+      "name": "Ezekiel (closed guard)",
+      "from": "bottom-closed-guard-kneeling",
+      "col": "sub",
+      "note": "Sleeve choke from bottom with their head pulled down."
+    },
+    {
+      "id": "lumberjack-sweep",
+      "name": "Lumberjack sweep",
+      "from": "bottom-closed-guard-standing",
+      "col": "transition",
+      "note": "Grab both heels as they stand and sit them down."
+    },
+    {
+      "id": "double-ankle-sweep",
+      "name": "Double ankle sweep",
+      "from": "bottom-closed-guard-standing",
+      "col": "transition",
+      "note": "Catch both ankles and push their hips back."
+    },
+    {
+      "id": "spider-guard-entry",
+      "name": "Spider guard entry",
+      "from": "bottom-open-guard",
+      "col": "transition",
+      "note": "Sleeve grips with feet in the biceps."
+    },
+    {
+      "id": "de-la-riva-entry",
+      "name": "De La Riva entry",
+      "from": "bottom-open-guard",
+      "col": "transition",
+      "note": "Hook the outside of their lead leg."
+    },
+    {
+      "id": "lasso-guard-entry",
+      "name": "Lasso guard entry",
+      "from": "bottom-open-guard",
+      "col": "transition",
+      "note": "Wrap your leg round their arm with a sleeve grip."
+    },
+    {
+      "id": "single-leg-x-entry",
+      "name": "Single leg X entry",
+      "from": "bottom-open-guard",
+      "col": "transition",
+      "note": "Get under them and trap one leg."
+    },
+    {
+      "id": "collar-sleeve-sweep",
+      "name": "Collar sleeve sweep",
+      "from": "bottom-open-guard",
+      "col": "transition",
+      "note": "Gi: collar and sleeve grips, foot on the hip, sickle the leg."
+    },
+    {
+      "id": "estima-lock",
+      "name": "Estima lock",
+      "from": "bottom-open-guard",
+      "col": "sub",
+      "note": "Footlock from a foot on your hip (gi)."
+    },
+    {
+      "id": "shin-to-shin-entry",
+      "name": "Shin to shin entry",
+      "from": "bottom-open-guard-seated",
+      "col": "transition",
+      "note": "Shin against their shin to enter single leg X."
+    },
+    {
+      "id": "collar-drag-seated-guard",
+      "name": "Collar drag (seated guard)",
+      "from": "bottom-open-guard-seated",
+      "col": "transition",
+      "note": "Pull their head past you and take the back."
+    },
+    {
+      "id": "wrestle-up-seated-guard",
+      "name": "Wrestle up (seated guard)",
+      "from": "bottom-open-guard-seated",
+      "col": "transition",
+      "note": "Come up on a single leg from seated."
+    },
+    {
+      "id": "shoulder-crunch-sweep",
+      "name": "Shoulder crunch sweep",
+      "from": "bottom-butterfly",
+      "col": "transition",
+      "note": "Overhook the shoulder and sweep with a hook."
+    },
+    {
+      "id": "butterfly-to-single-leg-x",
+      "name": "Butterfly to single leg X",
+      "from": "bottom-butterfly",
+      "col": "transition",
+      "note": "Lift a leg with your hook and slide into SLX."
+    },
+    {
+      "id": "dlr-sweep-sleeve-and-ankle",
+      "name": "DLR sweep (sleeve and ankle)",
+      "from": "bottom-dlr",
+      "col": "transition",
+      "note": "Hold sleeve and ankle, push with the hook, off-balance them."
+    },
+    {
+      "id": "dlr-to-x-guard",
+      "name": "DLR to X guard",
+      "from": "bottom-dlr",
+      "col": "transition",
+      "note": "Slide under them from DLR into X guard."
+    },
+    {
+      "id": "reverse-dlr-to-single-leg-x",
+      "name": "Reverse DLR to single leg X",
+      "from": "bottom-reverse-dlr",
+      "col": "transition",
+      "note": "Invert under them and catch the leg."
+    },
+    {
+      "id": "x-guard-technical-stand-up-sweep",
+      "name": "X guard technical stand-up sweep",
+      "from": "bottom-x-guard",
+      "col": "transition",
+      "note": "Kick them off balance and come up holding the leg."
+    },
+    {
+      "id": "slx-sweep-stand-up",
+      "name": "SLX sweep (stand up)",
+      "from": "bottom-slx",
+      "col": "transition",
+      "note": "Kick the leg and stand up holding the ankle."
+    },
+    {
+      "id": "slx-to-50-50",
+      "name": "SLX to 50/50",
+      "from": "bottom-slx",
+      "col": "transition",
+      "note": "Swing your leg round to lock 50/50."
+    },
+    {
+      "id": "outside-heel-hook",
+      "name": "Outside heel hook",
+      "from": "bottom-slx",
+      "col": "sub",
+      "note": "Heel hook from outside ashi garami (no-gi)."
+    },
+    {
+      "id": "toe-hold-slx",
+      "name": "Toe hold (SLX)",
+      "from": "bottom-slx",
+      "col": "sub",
+      "note": "Figure-four the foot from single leg X."
+    },
+    {
+      "id": "kneebar-saddle",
+      "name": "Kneebar (saddle)",
+      "from": "bottom-saddle",
+      "col": "sub",
+      "note": "Hug the leg and extend your hips from the saddle."
+    },
+    {
+      "id": "calf-slicer",
+      "name": "Calf slicer",
+      "from": "bottom-saddle",
+      "col": "sub",
+      "note": "Crush the calf with your shin behind the knee."
+    },
+    {
+      "id": "aoki-lock",
+      "name": "Aoki lock",
+      "from": "bottom-saddle",
+      "col": "sub",
+      "note": "Ankle lock from the saddle, attacking the Achilles."
+    },
+    {
+      "id": "heel-hook-50-50",
+      "name": "Heel hook (50/50)",
+      "from": "fifty-fifty",
+      "col": "sub",
+      "note": "Inside heel hook from 50/50 (no-gi)."
+    },
+    {
+      "id": "50-50-sweep",
+      "name": "50/50 sweep",
+      "from": "fifty-fifty",
+      "col": "transition",
+      "note": "Off-balance them from 50/50 and come up on top."
+    },
+    {
+      "id": "straight-ankle-lock-50-50",
+      "name": "Straight ankle lock (50/50)",
+      "from": "fifty-fifty",
+      "col": "sub",
+      "note": "Achilles lock from 50/50."
+    },
+    {
+      "id": "spider-guard-sweep-basic",
+      "name": "Spider guard sweep (basic)",
+      "from": "bottom-spider",
+      "col": "transition",
+      "note": "Push one bicep, pull the other sleeve, sickle the leg."
+    },
+    {
+      "id": "triangle-spider-guard",
+      "name": "Triangle (spider guard)",
+      "from": "bottom-spider",
+      "col": "sub",
+      "note": "Kick one arm through and lock the triangle."
+    },
+    {
+      "id": "omoplata-spider-guard",
+      "name": "Omoplata (spider guard)",
+      "from": "bottom-spider",
+      "col": "sub",
+      "note": "Swing your leg over the arm into an omoplata."
+    },
+    {
+      "id": "lasso-sweep",
+      "name": "Lasso sweep",
+      "from": "bottom-lasso",
+      "col": "transition",
+      "note": "Pull the lasso arm and push the leg out."
+    },
+    {
+      "id": "lasso-omoplata",
+      "name": "Lasso omoplata",
+      "from": "bottom-lasso",
+      "col": "sub",
+      "note": "Turn the lasso into an omoplata."
+    },
+    {
+      "id": "k-guard-to-saddle",
+      "name": "K guard to saddle",
+      "from": "bottom-kguard",
+      "col": "transition",
+      "note": "Rotate under them and lock the saddle (matrix)."
+    },
+    {
+      "id": "matrix-back-take",
+      "name": "Matrix back take",
+      "from": "bottom-kguard",
+      "col": "transition",
+      "note": "Use the K guard to spin to their back."
+    },
+    {
+      "id": "electric-chair-sweep",
+      "name": "Electric chair sweep",
+      "from": "bottom-half-guard",
+      "col": "transition",
+      "note": "From lockdown, open their legs and sweep (no-gi)."
+    },
+    {
+      "id": "lockdown-entry",
+      "name": "Lockdown entry",
+      "from": "bottom-half-guard",
+      "col": "transition",
+      "note": "Lock their trapped leg in a figure-four with your legs."
+    },
+    {
+      "id": "half-guard-to-single-leg",
+      "name": "Half guard to single leg",
+      "from": "bottom-half-guard",
+      "col": "transition",
+      "note": "Come up on the trapped leg into a single leg."
+    },
+    {
+      "id": "homer-simpson-sweep",
+      "name": "Homer Simpson sweep",
+      "from": "bottom-half-guard-deep",
+      "col": "transition",
+      "note": "Roll under them from deep half and come up."
+    },
+    {
+      "id": "deep-half-back-take",
+      "name": "Deep half back take",
+      "from": "bottom-half-guard-deep",
+      "col": "transition",
+      "note": "Come out the back door to their back."
+    },
+    {
+      "id": "shoulder-crunch-sweep-knee-shield",
+      "name": "Shoulder crunch sweep (knee shield)",
+      "from": "bottom-half-guard-knee-shield",
+      "col": "transition",
+      "note": "Overhook their arm and roll them over the shield."
+    },
+    {
+      "id": "knee-shield-to-z-guard-triangle",
+      "name": "Knee shield to Z guard triangle",
+      "from": "bottom-half-guard-knee-shield",
+      "col": "transition",
+      "note": "Use the shield to kick an arm through for a triangle."
+    },
+    {
+      "id": "gogoplata",
+      "name": "Gogoplata",
+      "from": "bottom-rubber-guard",
+      "col": "sub",
+      "note": "Shin across their throat, pull their head down."
+    },
+    {
+      "id": "triangle-rubber-guard",
+      "name": "Triangle (rubber guard)",
+      "from": "bottom-rubber-guard",
+      "col": "sub",
+      "note": "Mission control to triangle."
+    },
+    {
+      "id": "worm-guard-sweep",
+      "name": "Worm guard sweep",
+      "from": "bottom-lapel-guard",
+      "col": "transition",
+      "note": "Gi: feed their lapel round their leg and sweep."
+    },
+    {
+      "id": "mount-escape-kipping",
+      "name": "Mount escape (kipping)",
+      "from": "bottom-mount",
+      "col": "transition",
+      "note": "Bridge, kip your hips and shrimp back to guard."
+    },
+    {
+      "id": "s-mount-escape",
+      "name": "S-mount escape",
+      "from": "bottom-mount-s",
+      "col": "transition",
+      "note": "Protect the arm, bridge and turn in."
+    },
+    {
+      "id": "technical-mount-escape",
+      "name": "Technical mount escape",
+      "from": "bottom-mount-technical",
+      "col": "transition",
+      "note": "Stop the back take and get back to guard."
+    },
+    {
+      "id": "ghost-escape",
+      "name": "Ghost escape",
+      "from": "bottom-side-control",
+      "col": "transition",
+      "note": "Slide under them and come out the back to their back or turtle."
+    },
+    {
+      "id": "kesa-gatame-escape-bridge-and-roll",
+      "name": "Kesa gatame escape (bridge and roll)",
+      "from": "bottom-side-control-kesa",
+      "col": "transition",
+      "note": "Bridge into them and roll them over your chest."
+    },
+    {
+      "id": "kesa-gatame-escape-back-out",
+      "name": "Kesa gatame escape (back out)",
+      "from": "bottom-side-control-kesa",
+      "col": "transition",
+      "note": "Free your head and back out to their back."
+    },
+    {
+      "id": "back-escape-body-triangle",
+      "name": "Back escape (body triangle)",
+      "from": "bottom-back-mount",
+      "col": "transition",
+      "note": "Unlock the body triangle and turn in."
+    },
+    {
+      "id": "peek-out-front-headlock",
+      "name": "Peek out (front headlock)",
+      "from": "bottom-front-headlock",
+      "col": "transition",
+      "note": "Free your head and come round the side."
+    },
+    {
+      "id": "crucifix-escape",
+      "name": "Crucifix escape",
+      "from": "bottom-crucifix",
+      "col": "transition",
+      "note": "Free your trapped arm and turn in."
+    },
+    {
+      "id": "peterson-roll",
+      "name": "Peterson roll",
+      "from": "bottom-turtle",
+      "col": "transition",
+      "note": "Roll them under you from turtle."
+    },
+    {
+      "id": "stand-up-turtle",
+      "name": "Stand up (turtle)",
+      "from": "bottom-turtle",
+      "col": "transition",
+      "note": "Hand fight and stand up from turtle."
+    },
+    {
+      "id": "body-lock-escape-standing",
+      "name": "Body lock escape (standing)",
+      "from": "bottom-body-lock",
+      "col": "transition",
+      "note": "Hand fight the lock and turn in."
+    },
+    {
+      "id": "standing-back-escape",
+      "name": "Standing back escape",
+      "from": "bottom-back-take-standing",
+      "col": "transition",
+      "note": "Break the grip and turn to face them."
+    },
+    {
+      "id": "arm-triangle-mount",
+      "name": "Arm triangle (mount)",
+      "from": "top-mount",
+      "col": "sub",
+      "note": "Head and arm choke, finishing from mount."
+    },
+    {
+      "id": "gift-wrap",
+      "name": "Gift wrap",
+      "from": "top-mount",
+      "col": "transition",
+      "note": "Wrap their arm across their neck to take the back."
+    },
+    {
+      "id": "mount-to-technical-mount",
+      "name": "Mount to technical mount",
+      "from": "top-mount",
+      "col": "transition",
+      "note": "Step up to technical mount as they turn."
+    },
+    {
+      "id": "kimura-mount",
+      "name": "Kimura (mount)",
+      "from": "top-mount",
+      "col": "sub",
+      "note": "Figure-four the arm from mount."
+    },
+    {
+      "id": "s-mount-arm-bar",
+      "name": "S-mount arm bar",
+      "from": "top-mount-s",
+      "col": "sub",
+      "note": "Arm bar finishing from S-mount."
+    },
+    {
+      "id": "technical-mount-to-back-take",
+      "name": "Technical mount to back take",
+      "from": "top-mount-technical",
+      "col": "transition",
+      "note": "Slide your hook in and take the back."
+    },
+    {
+      "id": "side-control-to-kesa-gatame",
+      "name": "Side control to kesa gatame",
+      "from": "top-side-control",
+      "col": "transition",
+      "note": "Switch your hips to scarf hold."
+    },
+    {
+      "id": "side-control-to-crucifix",
+      "name": "Side control to crucifix",
+      "from": "top-side-control",
+      "col": "transition",
+      "note": "Trap the near arm with your legs."
+    },
+    {
+      "id": "wrist-lock-side-control",
+      "name": "Wrist lock (side control)",
+      "from": "top-side-control",
+      "col": "sub",
+      "note": "Bend their wrist with their arm pinned."
+    },
+    {
+      "id": "arm-bar-across-the-leg-kesa",
+      "name": "Arm bar across the leg (kesa)",
+      "from": "top-side-control-kesa",
+      "col": "sub",
+      "note": "Straighten their arm across your thigh."
+    },
+    {
+      "id": "kesa-gatame-to-mount",
+      "name": "Kesa gatame to mount",
+      "from": "top-side-control-kesa",
+      "col": "transition",
+      "note": "Step over from scarf hold to mount."
+    },
+    {
+      "id": "back-triangle",
+      "name": "Back triangle",
+      "from": "top-back-mount",
+      "col": "sub",
+      "note": "Lock a triangle on their arm and neck from the back."
+    },
+    {
+      "id": "body-triangle",
+      "name": "Body triangle",
+      "from": "top-back-mount",
+      "col": "transition",
+      "note": "Swap your hooks for a body triangle."
+    },
+    {
+      "id": "truck-entry",
+      "name": "Truck entry",
+      "from": "top-turtle",
+      "col": "transition",
+      "note": "Trap their leg and roll into the truck."
+    },
+    {
+      "id": "twister",
+      "name": "Twister",
+      "from": "top-turtle",
+      "col": "sub",
+      "note": "Spine lock from the truck (no-gi)."
+    },
+    {
+      "id": "banana-split",
+      "name": "Banana split",
+      "from": "top-turtle",
+      "col": "sub",
+      "note": "Split their legs from the truck."
+    },
+    {
+      "id": "japanese-necktie",
+      "name": "Japanese necktie",
+      "from": "top-front-headlock",
+      "col": "sub",
+      "note": "Front headlock choke, rolling on top of their back."
+    },
+    {
+      "id": "crucifix-choke",
+      "name": "Crucifix choke",
+      "from": "top-crucifix",
+      "col": "sub",
+      "note": "Choke with their arms trapped."
+    },
+    {
+      "id": "crucifix-arm-lock",
+      "name": "Crucifix arm lock",
+      "from": "top-crucifix",
+      "col": "sub",
+      "note": "Straighten the trapped arm across your leg."
+    },
+    {
+      "id": "leg-weave-pass",
+      "name": "Leg weave pass",
+      "from": "top-open-guard",
+      "col": "transition",
+      "note": "Weave your arm through their legs and pass."
+    },
+    {
+      "id": "stack-pass",
+      "name": "Stack pass",
+      "from": "top-open-guard",
+      "col": "transition",
+      "note": "Stack their hips over their head and pass."
+    },
+    {
+      "id": "body-lock-pass",
+      "name": "Body lock pass",
+      "from": "top-open-guard",
+      "col": "transition",
+      "note": "Lock your hands round their hips and pass."
+    },
+    {
+      "id": "headquarters-pass",
+      "name": "Headquarters pass",
+      "from": "top-open-guard",
+      "col": "transition",
+      "note": "Knee between their legs, then knee cut or back step."
+    },
+    {
+      "id": "cartwheel-pass",
+      "name": "Cartwheel pass",
+      "from": "top-open-guard",
+      "col": "transition",
+      "note": "Cartwheel over their legs to their back or side."
+    },
+    {
+      "id": "hip-switch-pass",
+      "name": "Hip switch pass",
+      "from": "top-half-guard",
+      "col": "transition",
+      "note": "Switch your hips and slide your leg free."
+    },
+    {
+      "id": "kimura-top-half-guard",
+      "name": "Kimura (top half guard)",
+      "from": "top-half-guard",
+      "col": "sub",
+      "note": "Figure-four the arm from top half guard."
+    },
+    {
+      "id": "deep-half-pass",
+      "name": "Deep half pass",
+      "from": "top-half-guard-deep",
+      "col": "transition",
+      "note": "Flatten them and back step out of deep half."
+    },
+    {
+      "id": "knee-shield-pass",
+      "name": "Knee shield pass",
+      "from": "top-half-guard-knee-shield",
+      "col": "transition",
+      "note": "Shoulder pressure to flatten the shield and pass."
+    },
+    {
+      "id": "x-guard-pass",
+      "name": "X guard pass",
+      "from": "top-x-guard",
+      "col": "transition",
+      "note": "Back step out of X guard."
+    },
+    {
+      "id": "k-guard-pass",
+      "name": "K guard pass",
+      "from": "top-kguard",
+      "col": "transition",
+      "note": "Clear the inside leg and pass before the inversion."
+    },
+    {
+      "id": "saddle-escape",
+      "name": "Saddle escape",
+      "from": "top-saddle",
+      "col": "transition",
+      "note": "Defend the heel hook and clear the knee line."
+    },
+    {
+      "id": "rubber-guard-pass",
+      "name": "Rubber guard pass",
+      "from": "top-rubber-guard",
+      "col": "transition",
+      "note": "Posture up, free the clamp and pass."
+    },
+    {
+      "id": "lapel-guard-pass",
+      "name": "Lapel guard pass",
+      "from": "top-lapel-guard",
+      "col": "transition",
+      "note": "Gi: strip the lapel grip and pass."
+    }
+  ]
+}

@@ -1327,6 +1327,71 @@
     });
   }
 
+  // ---------- to add: BJJ moves that aren't in the wiki yet, for the user to pick from ----------
+  // The list and the user's "To add" ticks live in move-ideas.json ({ toAdd: [id, ...], moves: [{ id, name, from, col, note }] }).
+  // A move drops off the page once a technique page with the same name or id exists.
+  function moveIdeas() {
+    const have = new Set([...pages.values()].filter(p => p.kind === "technique").map(p => p.name.trim().toLowerCase()));
+    return ((BASE.moveIdeas && BASE.moveIdeas.moves) || [])
+      .filter(m => m && m.id && m.name && !pages.has(m.id) && !have.has(m.name.trim().toLowerCase()));
+  }
+
+  function viewToAdd() {
+    const moves = moveIdeas();
+    const ticked = new Set((BASE.moveIdeas && BASE.moveIdeas.toAdd) || []);
+    const groups = new Map();
+    for (const m of moves) { if (!groups.has(m.from)) groups.set(m.from, []); groups.get(m.from).push(m); }
+    const posName = id => (pages.get(id) || { name: id || "Other" }).name;
+    return `
+      <article class="page ta-page">
+        <h1>Moves to add</h1>
+        <p class="lead">Common BJJ moves that aren't in the wiki yet, grouped by the position they start from. Tick <strong>To add</strong> on the ones you want added. Ticks save automatically.</p>
+        <p class="ta-bar"><strong id="taCount">${moves.filter(m => ticked.has(m.id)).length} of ${moves.length} ticked to add</strong>
+          <label class="ta-filter"><input type="checkbox" id="taOnly"> Only show ticked</label>
+          <span id="taStatus" class="muted" role="status"></span></p>
+        ${moves.length ? "" : `<p class="muted">Every move on the list is in the wiki now.</p>`}
+        <div id="taList">${[...groups].map(([from, list]) => `
+          <section class="ta-group">
+            <h2>${pages.has(from) ? link(from) : esc(posName(from))}</h2>
+            <ul class="ta-moves">${list.map(m => `
+              <li data-id="${esc(m.id)}" class="sg-${sgCat(m)} sg-${sgKind(m)}${ticked.has(m.id) ? " ticked" : ""}">
+                <label class="ta-check"><input type="checkbox"${ticked.has(m.id) ? " checked" : ""} aria-label="To add: ${esc(m.name)}"> To add</label>
+                <span class="ta-name"><strong>${esc(m.name)}</strong> <span class="muted">· ${sgKind(m) === "sub" ? "submission" : "transition"}</span>${m.note ? `<br><span class="muted">${esc(m.note)}</span>` : ""}</span>
+              </li>`).join("")}
+            </ul>
+          </section>`).join("")}
+        </div>
+      </article>`;
+  }
+
+  function wireToAdd() {
+    const listEl = document.getElementById("taList");
+    if (!listEl) return;
+    const status = document.getElementById("taStatus");
+    const only = document.getElementById("taOnly");
+    const showOnly = () => {
+      listEl.classList.toggle("ta-only", only.checked);
+      listEl.querySelectorAll(".ta-group").forEach(g => { g.hidden = only.checked && !g.querySelector("li.ticked"); });
+    };
+    only.addEventListener("change", showOnly);
+    listEl.addEventListener("change", async e => {
+      const box = e.target.closest(".ta-check input");
+      if (!box) return;
+      box.closest("li").classList.toggle("ticked", box.checked);
+      const shown = [...listEl.querySelectorAll("li")];
+      const tickedNow = shown.filter(li => li.classList.contains("ticked")).map(li => li.dataset.id);
+      document.getElementById("taCount").textContent = `${tickedNow.length} of ${shown.length} ticked to add`;
+      showOnly();
+      // ticks on moves that have since been added to the wiki stay in the file
+      const visible = new Set(shown.map(li => li.dataset.id));
+      const toAdd = tickedNow.concat(((BASE.moveIdeas && BASE.moveIdeas.toAdd) || []).filter(id => !visible.has(id)));
+      BASE.moveIdeas = Object.assign({}, BASE.moveIdeas, { toAdd });
+      status.textContent = "Saving…";
+      try { await apiCall("PUT", "/api/move-ideas", { toAdd }); status.textContent = "Saved"; }
+      catch (err) { status.textContent = "Couldn't save: " + err.message; }
+    });
+  }
+
   // ---------- quiz: multiple-choice questions about the submissions in the current game ----------
   // Questions are built from each submission's own page (position, summary, first key step, defense);
   // wrong answers come from the other submissions in the game. Same source as the Move list (currentGamePicks).
@@ -1726,6 +1791,7 @@
     else if (parts[0] === "move-list") { html = viewMoveList(); title = "Move list · GrappleWiki"; }
     else if (parts[0] === "study-guide") { html = viewStudyGuide(); title = "Study guide · GrappleWiki"; }
     else if (parts[0] === "quiz") { html = viewQuiz(); title = "Quiz · GrappleWiki"; }
+    else if (parts[0] === "to-add") { html = viewToAdd(); title = "Moves to add · GrappleWiki"; }
     else if (parts[0] === "all") { html = viewAll(); title = "All pages · GrappleWiki"; }
     else if (parts[0] === "wanted") { html = viewWanted(); title = "Wanted pages · GrappleWiki"; }
     else if (parts[0] === "search") { html = viewSearch(params.get("q") || ""); title = "Search · GrappleWiki"; }
@@ -1746,6 +1812,7 @@
     if (parts[0] === "move-list") wireMoveList();
     if (parts[0] === "study-guide") wireStudyGuide();
     if (parts[0] === "quiz") wireQuiz();
+    if (parts[0] === "to-add") wireToAdd();
     if (parts[0] === "your-game") {
       wireYourGameChart();
       const printBtn = document.getElementById("ygPrint");
