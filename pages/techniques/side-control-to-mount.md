@@ -48,10 +48,10 @@ Block the knee with your elbow or knee before it crosses your belly.
 
 ## Images
 
-![1. Control their near arm and hip](needed)
-![2. Slide your knee across their belly toward the far hip](needed)
-![3. Step your foot over and post on the mat](needed)
-![4. Settle into low mount before they can recover](needed)
+![1. Control their near arm and hip (own image)](images/Top/Side%20control/Side%20control%20to%20mount/Control%20their%20near%20arm%20and%20hip.png)
+![2. Slide your knee across their belly toward the far hip (own image)](images/Top/Side%20control/Side%20control%20to%20mount/Slide%20your%20knee%20across%20their%20belly%20toward%20the%20far%20hip.png)
+![3. Step your foot over and post on the mat (own image)](images/Top/Side%20control/Side%20control%20to%20mount/Step%20your%20foot%20over%20and%20post%20on%20the%20mat.png)
+![4. Settle into low mount before they can recover (own image)](images/Top/Side%20control/Side%20control%20to%20mount/Settle%20into%20low%20mount%20before%20they%20can%20recover.png)
 
 ## Video
 
@@ -60,3 +60,5 @@ https://www.youtube.com/watch?v=3KCm38aFuV8
 ## Notes
 
 Video: "Side Control to Mount Transition for White Belts" (Chewjitsu).
+
+Photos 1, 2, 3, 4: own images, saved in images/Top/Side control/Side control to mount/.
