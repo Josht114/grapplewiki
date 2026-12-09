@@ -1221,7 +1221,7 @@
           <h1>Study guide</h1>
           <div class="actions"><button type="button" class="btn" id="sgCopy">Copy list</button></div>
         </div>
-        <p class="sg-progress"><strong id="sgDone">${doneCount} of ${moves.length} done</strong></p>
+        <div class="sg-progress" id="sgProgress">${sgProgressHtml(doneCount, moves.length)}</div>
         <p class="muted">Tick a move off when you've studied it. Drag a move, or use its ↑ ↓ buttons, to put them in the order you want to study them. Changes save automatically. <span id="sgStatus" role="status"></span></p>
         <ul class="sg-legend" aria-label="Colour key">${["positive", "negative", "neutral"].flatMap(cat => ["sub", "transition"].map(kind => `
           <li class="sg-${cat} sg-${kind}"><span class="sg-swatch" aria-hidden="true"></span>${SG_CAT_LABEL[cat]} position · ${kind === "sub" ? "submission" : "transition"}</li>`)).join("")}
@@ -1238,6 +1238,13 @@
           </li>`).join("")}
         </ol>
       </article>`;
+  }
+
+  // the "N of M done" count and the percentage-complete bar under the Study guide title
+  function sgProgressHtml(doneCount, total) {
+    const pct = total ? Math.round(doneCount / total * 100) : 0;
+    return `<p><strong>${doneCount} of ${total} done</strong> <span class="muted">(${pct}%)</span></p>
+      <div class="sg-bar" role="progressbar" aria-label="Study guide progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><span style="width:${pct}%"></span></div>`;
   }
 
   function wireStudyGuide() {
@@ -1269,7 +1276,7 @@
       const box = e.target.closest(".sg-check");
       if (!box) return;
       box.closest("li").classList.toggle("done", box.checked);
-      document.getElementById("sgDone").textContent = `${list.querySelectorAll("li.done").length} of ${list.children.length} done`;
+      document.getElementById("sgProgress").innerHTML = sgProgressHtml(list.querySelectorAll("li.done").length, list.children.length);
       save(true);
     });
 
