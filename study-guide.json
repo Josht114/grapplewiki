@@ -29,8 +29,8 @@
     "single-leg",
     "guillotine",
     "over-under-pass",
-    "smash-pass",
     "tripod-sweep",
+    "smash-pass",
     "butterfly-sweep",
     "sit-to-butterfly",
     "knee-on-belly-guard-recovery",
@@ -87,6 +87,7 @@
     "toreando-pass",
     "knee-cut-pass",
     "double-under-pass",
-    "knee-slice-half-guard"
+    "knee-slice-half-guard",
+    "side-control-to-mount"
   ]
 }

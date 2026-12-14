@@ -47,10 +47,10 @@ Hand-fight the choking arm with both hands and tuck your chin.
 
 ## Images
 
-![1. From the seatbelt, slide the choking arm under their chin so the elbow lines up with the chin](needed)
-![2. Grab your own biceps with the choking hand](needed)
-![3. Put the other hand behind their head](needed)
-![4. Squeeze your elbows together and expand your chest](needed)
+![1. From the seatbelt, slide the choking arm under their chin so the elbow lines up with the chin (own image)](images/Top/Back%20mount/Rear%20naked%20choke/From%20the%20seatbelt%2C%20slide%20the%20choking%20arm%20under%20their%20chin%20so%20the%20elbow%20lines%20up%20with%20the%20chin.png)
+![2. Grab your own biceps with the choking hand (own image)](images/Top/Back%20mount/Rear%20naked%20choke/Grab%20your%20own%20biceps%20with%20the%20choking%20hand.png)
+![3. Put the other hand behind their head (own image)](images/Top/Back%20mount/Rear%20naked%20choke/Put%20the%20other%20hand%20behind%20their%20head.png)
+![4. Squeeze your elbows together and expand your chest (own image)](images/Top/Back%20mount/Rear%20naked%20choke/Squeeze%20your%20elbows%20together%20and%20expand%20your%20chest.png)
 
 ## Video
 
@@ -61,3 +61,5 @@ https://www.youtube.com/watch?v=svS5_yTn7M0
 Hand fighting is the battle. Win the [[Grip fighting]] first, and keep your hooks or body triangle so they can't turn in.
 
 Video: "Rear Naked Choke Tutorial" (Rez Jiujitsu).
+
+Photos 1, 2, 3, 4: own images, saved in images/Top/Back mount/Rear naked choke/.
