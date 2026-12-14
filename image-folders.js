@@ -82,7 +82,7 @@ for (const p of pages) {
   targets.add(folder);
   p.links = [];
   for (const line of p.images || []) {
-    const m = line.match(/^!\[[^\]]*\]\((\S+?)\)$/);
+    const m = line.match(/^!\[.*\]\((\S+?)\)$/); // the caption may hold [[Page]] links
     if (!m || !LOCAL_IMAGE_RE.test(m[1])) continue;
     const src = path.resolve(ROOT, decodeURIComponent(m[1]));
     if (!fs.existsSync(src)) { problems.push(`${p.id}: photo not found: ${m[1]}`); continue; }

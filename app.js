@@ -125,11 +125,12 @@
   // "![Caption](needed)" is a placeholder for a photo the user still has to find: drawn as an empty "Photo needed" box.
   function imageList(lines) {
     return (lines || []).map(l => {
-      const m = String(l).match(/^!\[([^\]]*)\]\((\S+?)\)$/);
+      const m = String(l).match(/^!\[(.*)\]\((\S+?)\)$/); // the caption may hold [[Page]] links
       const raw = m ? m[2] : String(l).trim();
-      if (m && raw === "needed") return { needed: true, caption: m[1].trim() };
+      const caption = m ? m[1].replace(/\[\[([^\]]*)\]\]/g, "$1").trim() : ""; // shown as plain text
+      if (m && raw === "needed") return { needed: true, caption };
       const src = LOCAL_IMAGE_RE.test(raw) ? raw : safeUrl(raw);
-      return src ? { src, caption: m ? m[1].trim() : "" } : null;
+      return src ? { src, caption } : null;
     }).filter(Boolean);
   }
   function youtubeId(u) {

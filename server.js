@@ -105,7 +105,7 @@ function clean(kind, input) {
     steps: Array.isArray(input.steps) ? input.steps.map(s => str(s).replace(/\s*\n\s*/g, " ")).filter(Boolean) : [],
     // "![Caption](https://...)", "![Caption](images/file.jpg)" or "![Caption](needed)" lines; anything else is dropped
     images: Array.isArray(input.images) ? input.images.map(s => str(s).replace(/\s*\n\s*/g, " ")).filter(s => {
-      const m = s.match(/^!\[[^\]]*\]\(([^\s)]+)\)$/);
+      const m = s.match(/^!\[.*\]\(([^\s)]+)\)$/); // the caption may hold [[Page]] links
       return !!m && (/^https?:\/\/\S+$/.test(m[1]) || LOCAL_IMAGE_RE.test(m[1]) || m[1] === "needed"); // "needed": a placeholder
     }) : [],
     // one or more video URLs, one per line
