@@ -48,10 +48,10 @@ Keep your elbows tight to your body so your arm can't be pinned beside your head
 
 ## Images
 
-![1. Pin their wrist to the mat with their elbow bent at 90°](needed)
-![2. Thread your other arm under their elbow and grab your own wrist](needed)
-![3. Keep your chest low over their arm](needed)
-![4. Slide the wrist toward their hip and lift the elbow](needed)
+![1. Pin their wrist to the mat with their elbow bent at 90° (own image)](images/Top/Mount/Americana%20%28mount%29/Pin%20their%20wrist%20to%20the%20mat%20with%20their%20elbow%20bent%20at%2090.png)
+![2. Thread your other arm under their elbow and grab your own wrist (own image)](images/Top/Mount/Americana%20%28mount%29/Thread%20your%20other%20arm%20under%20their%20elbow%20and%20grab%20your%20own%20wrist.png)
+![3. Keep your chest low over their arm (own image)](images/Top/Mount/Americana%20%28mount%29/Keep%20your%20chest%20low%20over%20their%20arm.png)
+![4. Slide the wrist toward their hip and lift the elbow (own image)](images/Top/Mount/Americana%20%28mount%29/Slide%20the%20wrist%20toward%20their%20hip%20and%20lift%20the%20elbow.png)
 
 ## Video
 
@@ -60,3 +60,5 @@ https://www.youtube.com/watch?v=WLqWGE4YgT8
 ## Notes
 
 Video: "How to Do an Americana from Mount" (Howcast).
+
+Photos 1, 2, 3, 4: own images, saved in images/Top/Mount/Americana (mount)/.
