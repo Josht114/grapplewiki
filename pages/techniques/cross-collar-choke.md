@@ -45,9 +45,9 @@ Stop the second grip, then use the opponent's forward posture to escape.
 
 ## Images
 
-![1. Feed the first hand deep into the collar, fingers in](needed)
-![2. Place the second grip on the opposite collar](needed)
-![3. Drop your elbows toward the mat and pull them apart as you bring your head down](needed)
+![1. Feed the first hand deep into the collar, fingers in (own image)](images/Top/Mount/Cross%20collar%20choke/Feed%20the%20first%20hand%20deep%20into%20the%20collar%2C%20fingers%20in.png)
+![2. Place the second grip on the opposite collar (own image)](images/Top/Mount/Cross%20collar%20choke/Place%20the%20second%20grip%20on%20the%20opposite%20collar.png)
+![3. Drop your elbows toward the mat and pull them apart as you bring your head down (own image)](images/Top/Mount/Cross%20collar%20choke/Drop%20your%20elbows%20toward%20the%20mat%20and%20pull%20them%20apart%20as%20you%20bring%20your%20head%20down.png)
 
 ## Video
 
@@ -56,3 +56,5 @@ https://www.youtube.com/watch?v=WXFIycNajOw
 ## Notes
 
 Video: "How to Actually Finish the Cross Choke from Mount" (Stephan Kesting).
+
+Photos 1, 2, 3: own images, saved in images/Top/Mount/Cross collar choke/.
