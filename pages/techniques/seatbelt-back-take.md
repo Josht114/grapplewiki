@@ -50,10 +50,10 @@ Keep your elbows tight and turn into them before the hooks go in.
 
 ## Images
 
-![1. Seatbelt: one arm over the shoulder, one under the armpit, hands locked](needed)
-![2. Glue your chest to their back](needed)
-![3. Insert the near hook](needed)
-![4. Roll to your underhook side and insert the second hook](needed)
+![1. Seatbelt: one arm over the shoulder, one under the armpit, hands locked (own image)](images/Top/Turtle/Seatbelt%20back%20take/Seatbelt%20one%20arm%20over%20the%20shoulder%20one%20under%20the%20armpit%20hands%20locked.png)
+![2. Glue your chest to their back (own image)](images/Top/Turtle/Seatbelt%20back%20take/Glue%20your%20chest%20to%20their%20back.png)
+![3. Insert the near hook (own image)](images/Top/Turtle/Seatbelt%20back%20take/Insert%20the%20near%20hook.png)
+![4. Roll to your underhook side and insert the second hook (own image)](images/Top/Turtle/Seatbelt%20back%20take/Roll%20to%20your%20underhook%20side%20and%20insert%20the%20second%20hook.png)
 
 ## Video
 
@@ -62,3 +62,5 @@ https://www.youtube.com/watch?v=Bm6bAMVyxk0
 ## Notes
 
 Video: "Seatbelt Back Take - Turtle Curriculum" (Submission Systems American Jiu-Jitsu).
+
+Photos 1, 2, 3, 4: own images, saved in images/Top/Turtle/Seatbelt back take/.

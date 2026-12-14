@@ -48,10 +48,10 @@ Hitchhiker escape: rotate your arm thumb-out, like a hitchhiker, and turn your b
 
 ## Images
 
-![1. Climb to high mount and isolate one arm](needed)
-![2. Step to [[Top mount (S-mount)]] on the side of the arm](needed)
-![3. Swing your leg over their head and sit close to the shoulder](needed)
-![4. Pinch the knees, thumb up, and lift the hips](needed)
+![1. Climb to high mount and isolate one arm (own image)](images/Top/Mount/Arm%20bar%20%28from%20mount%29/Climb%20to%20high%20mount%20and%20isolate%20one%20arm.png)
+![2. Step to [[Top mount (S-mount)]] on the side of the arm (own image)](images/Top/Mount/Arm%20bar%20%28from%20mount%29/Step%20to%20Top%20mount%20%28S-mount%29%20on%20the%20side%20of%20the%20arm.png)
+![3. Swing your leg over their head and sit close to the shoulder (own image)](images/Top/Mount/Arm%20bar%20%28from%20mount%29/Swing%20your%20leg%20over%20their%20head%20and%20sit%20close%20to%20the%20shoulder.png)
+![4. Pinch the knees, thumb up, and lift the hips (own image)](images/Top/Mount/Arm%20bar%20%28from%20mount%29/Pinch%20the%20knees%2C%20thumb%20up%2C%20and%20lift%20the%20hips.png)
 
 ## Video
 
@@ -60,3 +60,5 @@ https://www.youtube.com/watch?v=6W5eTSsM6EY
 ## Notes
 
 Video: "BJJ For Beginners: How to Apply an Armbar from Mount Position" (Alliance Jiu Jitsu Knoxville).
+
+Photos 1, 2, 3, 4: own images, saved in images/Top/Mount/Arm bar (from mount)/.

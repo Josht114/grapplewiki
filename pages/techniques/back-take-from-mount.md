@@ -48,10 +48,10 @@ Never turn your back to escape mount; stay flat and escape toward them.
 
 ## Images
 
-![1. Let them turn onto their side](needed)
-![2. Get a seatbelt grip as they turn](needed)
-![3. Insert your bottom hook, then the top hook](needed)
-![4. Roll to your side with them and settle](needed)
+![1. Let them turn onto their side (own image)](images/Top/Mount/Back%20take%20from%20mount/Let%20them%20turn%20onto%20their%20side.png)
+![2. Get a seatbelt grip as they turn (own image)](images/Top/Mount/Back%20take%20from%20mount/Get%20a%20seatbelt%20grip%20as%20they%20turn.png)
+![3. Insert your bottom hook, then the top hook (own image)](images/Top/Mount/Back%20take%20from%20mount/Insert%20your%20bottom%20hook%2C%20then%20the%20top%20hook.png)
+![4. Roll to your side with them and settle (own image)](images/Top/Mount/Back%20take%20from%20mount/Roll%20to%20your%20side%20with%20them%20and%20settle.png)
 
 ## Video
 
@@ -60,3 +60,5 @@ https://www.youtube.com/watch?v=Ed76Mg2NYgQ
 ## Notes
 
 Video: "Back takes from mount" (Sticks and Stones BJJ).
+
+Photos 1, 2, 3, 4: own images, saved in images/Top/Mount/Back take from mount/.
